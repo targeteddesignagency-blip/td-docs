@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TDA — Chess Exercise</title>
+<style>
+@page { size: letter; margin: 0.75in; }
+body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 11pt; line-height: 1.5; color: #1a1a1a; max-width: 900px; margin: 0 auto; padding: 20px; }
+h1 { font-size: 20pt; color: #c0392b; border-bottom: 3px solid #c0392b; padding-bottom: 8px; margin-top: 30px; }
+h2 { font-size: 16pt; color: #2c3e50; border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-top: 25px; }
+h3 { font-size: 13pt; color: #34495e; margin-top: 18px; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 10pt; }
+th { background-color: #2c3e50; color: white; padding: 8px 10px; text-align: left; }
+td { padding: 6px 10px; border-bottom: 1px solid #ecf0f1; }
+tr:nth-child(even) td { background-color: #f9f9f9; }
+pre { background-color: #f4f4f4; border: 1px solid #ddd; border-radius: 4px; padding: 12px; font-family: "Courier New", monospace; font-size: 9pt; line-height: 1.4; white-space: pre-wrap; overflow-wrap: break-word; }
+code { font-family: "Courier New", monospace; font-size: 10pt; }
+blockquote { border-left: 4px solid #c0392b; margin: 12px 0; padding: 10px 15px; background-color: #fdf2f0; font-style: italic; }
+ul, ol { margin: 8px 0; padding-left: 20px; }
+li { margin: 4px 0; }
+hr { border: none; border-top: 2px solid #ddd; margin: 20px 0; }
+strong { color: #2c3e50; }
+em { color: #555; }
+.nav { background: #2c3e50; padding: 10px 20px; margin: -20px -20px 20px -20px; }
+.nav a { color: #ecf0f1; text-decoration: none; margin-right: 20px; font-size: 10pt; }
+.nav a:hover { color: #c0392b; }
+</style>
+</head>
+<body>
+<div class="nav">
+<a href="/td-docs/">🏠 Home</a>
+<a href="/td-docs/docs/idaho/playbook.html">🤝 Idaho Playbook</a>
+<a href="/td-docs/docs/idaho/leadership.html">👥 Leadership</a>
+<a href="/td-docs/docs/legal/chess-exercise.html">⚖️ Legal</a>
+<a href="/td-docs/docs/strategy/intel-briefing.html">📊 Intel</a>
+</div>
+<h1>⚖️ Legal Chess — Thinking 3 Moves Ahead</h1>
+<p><strong>Agent: Justice | Date: 2026-05-21 | Classification: Internal — Attorney Review Required</strong></p>
+<hr />
+<blockquote>
+<p><strong>DISCLAIMER:</strong> This document is NOT legal advice. It is a compliance risk analysis prepared for decision-making purposes. Every item flagged herein should be reviewed by a licensed attorney before action is taken. The purpose of this document is to identify where the cliffs are — not to tell you to jump off them or not.</p>
+</blockquote>
+<hr />
+<h2>1. Legal Dependency Map</h2>
+<h3>Critical Path Diagram</h3>
+<pre><code>╔══════════════════════════════════════════════════════════════════╗
+║                    LEGAL DEPENDENCY MAP                         ║
+╚══════════════════════════════════════════════════════════════════╝
+
+TIER 0 — Foundation (NOTHING proceeds without these)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  [TX LLC Formation Filing]
+       │
+       ├──→ [Certificate of Formation] ← CHOKEPOINT #1
+       │         │
+       │         ├──→ [EIN from IRS] ← CHOKEPOINT #2
+       │         │       │
+       │         │       ├──→ [Texas Franchise Tax Account]
+       │         │       │       │
+       │         │       │       └──→ [TX Comptroller Registration]
+       │         │       │
+       │         │       ├──→ [Business Bank Account]
+       │         │       │       │
+       │         │       │       ├──→ [Grant Applications (entity-based)]
+       │         │       │       │
+       │         │       │       └──→ [Business-in-a-Box Revenue]
+       │         │       │
+       │         │       └──→ [SDVOSB Application]
+       │         │               │
+       │         │               └──→ [Federal Contract Eligibility]
+       │         │
+       │         └──→ [Operating Agreement]
+       │               │
+       │               ├──→ [Member/Manager Designation]
+       │               │
+       │               └──→ [Capital Contribution Documentation]
+       │
+       └──→ [Registered Agent Appointment]
+
+TIER 1 — Parallel Tracks (can prepare, cannot finalize)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  [Grant Applications]
+       │
+       ├──→ Can DRAFT now (individual/sole prop basis)
+       ├──→ CANNOT submit as entity until EIN obtained
+       ├──→ Some grants accept individual applicants → ⚠️ RISK
+       └──→ Multiple simultaneous grants → ⚠️ CONFLICT RISK
+
+  [Business-in-a-Box Hardware Product]
+       │
+       ├──→ Can DESIGN/DEVELOP now
+       ├──→ CANNOT sell without entity liability shield ← CRITICAL
+       ├──→ CANNOT open merchant account without EIN
+       └──→ Product liability exposure = UNLIMITED without LLC
+
+  [Trust Documents — 3 Family Members]
+       │
+       ├──→ Can PREPARE drafts now
+       ├──→ ⚠️ CANNOT execute without attorney review ← CRITICAL
+       ├──→ Funding trusts requires LLC → entity structure first
+       └──→ Irrevocable trust = PERMANENT — errors unfixable
+
+  [Fashion Subdivision Blueprint]
+       │
+       └──→ SHELVED — but document decision &amp; rationale
+           └──→ If revived → needs own LLC or Series LLC slot
+
+
+TIER 2 — Post-Formation (requires TIER 0 + TIER 1 completion)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  [SDVOSB Certification] → requires LLC + EIN + Veteran verification
+  [Federal Grant Compliance] → requires entity + accounting system
+  [Trust Funding] → requires LLC membership interest assignment
+  [IP Assignment] → requires entity to assign TO
+  [Insurance] → requires entity + revenue projections
+</code></pre>
+<h3>Chokepoint Summary</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Chokepoint</th>
+<th>Blocks</th>
+<th>Time to Resolve</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Certificate of Formation</td>
+<td>EVERYTHING downstream</td>
+<td>1-3 business days (TX SOS expedited)</td>
+<td>File ASAP — use expedited service</td>
+</tr>
+<tr>
+<td>2</td>
+<td>EIN</td>
+<td>Bank accounts, grants, SDVOSB, tax compliance</td>
+<td>1 business day (online)</td>
+<td>Apply online same day cert issues</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Operating Agreement</td>
+<td>Member rights, capital structure, management</td>
+<td>3-7 days (draft + review)</td>
+<td>Start drafting NOW — don't wait for cert</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Attorney Review of Trusts</td>
+<td>Trust execution, family liability</td>
+<td>1-4 weeks depending on attorney</td>
+<td>Engage attorney THIS WEEK</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Business Bank Account</td>
+<td>Revenue acceptance, grant disbursement</td>
+<td>1-3 days</td>
+<td>Have docs ready before walking in</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. Risk Audit for Parallel Operations</h2>
+<h3>🚨 CRITICAL RISK MATRIX</h3>
+<pre><code>RISK SEVERITY SCALE:
+  🔴 CRITICAL — Can cause irreversible legal/financial harm
+  🟠 HIGH     — Significant exposure requiring immediate mitigation
+  🟡 MEDIUM   — Manageable with proper safeguards
+  🟢 LOW      — Minimal exposure if handled properly
+</code></pre>
+<hr />
+<h3>Risk 2A: Grant Applications While LLC Isn't Formed</h3>
+<p><strong>Severity: 🔴 CRITICAL</strong></p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Analysis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The Problem</strong></td>
+<td>Submitting grant applications as an individual/sole proprietor when the business intent is clearly entity-based creates a credibility and compliance mismatch.</td>
+</tr>
+<tr>
+<td><strong>Specific Exposures</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>False Representation</td>
+<td>If the grant requires an organizational applicant and you apply as an individual, that's potentially a false statement under 18 U.S.C. § 1001 for federal grants.</td>
+</tr>
+<tr>
+<td>Tax Misalignment</td>
+<td>Grant income received by an individual is reported on Schedule C → self-employment tax (15.3%) + income tax. If the LLC is taxed as S-Corp, you save SE tax on distributions. Applying in the wrong entity status locks you into the wrong tax treatment for that grant.</td>
+</tr>
+<tr>
+<td>Eligibility Void</td>
+<td>Many grants (especially SDVOSB-targeted) require the applicant to be the verified entity. An individual application may be ineligible, and winning then having to return funds creates audit trail problems.</td>
+</tr>
+<tr>
+<td>Future Disqualification</td>
+<td>If you receive a grant as individual, then form LLC and apply for another, the grantor may flag the inconsistency and bar future applications.</td>
+</tr>
+<tr>
+<td><strong>Mitigation</strong></td>
+<td>If grants are going out TOMORROW and LLC isn't formed: (1) Identify which grants accept individual applicants and which require entities. (2) For entity-required grants — HOLD until EIN obtained. (3) For individual-eligible grants — apply BUT disclose pending LLC formation in the application. (4) Get written confirmation from grantor that individual application is acceptable.</td>
+</tr>
+<tr>
+<td><strong>Consequence of Ignoring</strong></td>
+<td>Grant recoupment, potential fraud allegation, tax penalties, future ineligibility.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Risk 2B: Business-in-a-Box While No Entity Structure</h3>
+<p><strong>Severity: 🔴 CRITICAL</strong></p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Analysis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The Problem</strong></td>
+<td>Selling a hardware product without an LLC means every unit sold creates personal unlimited liability.</td>
+</tr>
+<tr>
+<td><strong>Specific Exposures</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>Product Liability</td>
+<td>Hardware products can cause physical harm (electrical, mechanical, fire). Without an LLC, a single product liability claim reaches personal assets — house, savings, everything.</td>
+</tr>
+<tr>
+<td>Warranty &amp; Consumer Claims</td>
+<td>Magnuson-Moss Warranty Act, state consumer protection statutes — personal liability for defects, misrepresentation, failure to honor warranties.</td>
+</tr>
+<tr>
+<td>IP Infringement</td>
+<td>If the product inadvertently infringes a patent, personal liability for treble damages under 35 U.S.C. § 284.</td>
+</tr>
+<tr>
+<td>Contractual Exposure</td>
+<td>Supplier contracts, distribution agreements, vendor terms — all personally binding without entity shield.</td>
+</tr>
+<tr>
+<td>Tax Complications</td>
+<td>Revenue and expenses from hardware business commingled with other income → audit risk, missed deductions, incorrect filings.</td>
+</tr>
+<tr>
+<td><strong>Mitigation</strong></td>
+<td>(1) DO NOT sell/ship product until LLC is formed AND insurance is bound. (2) Development, prototyping, testing = fine. (3) Take pre-orders only with clear "product not yet available" language and no money accepted until entity exists. (4) Get product liability insurance quote NOW.</td>
+</tr>
+<tr>
+<td><strong>Consequence of Ignoring</strong></td>
+<td>Personal bankruptcy from a single lawsuit. No asset protection. No insurance payout if claim predates policy.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Risk 2C: Trust Documents to Family Before Attorney Review</h3>
+<p><strong>Severity: 🔴 CRITICAL</strong></p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Analysis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The Problem</strong></td>
+<td>Distributing trust documents to family members before attorney review creates multiple irreversible risks.</td>
+</tr>
+<tr>
+<td><strong>Specific Exposures</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>Irrevocable Trusts Are PERMANENT</td>
+<td>If the trust documents contain errors and family members sign, those trusts may be irrevocable. You can't undo an irrevocable trust without beneficiary consent + court petition — and even then, it's not guaranteed.</td>
+</tr>
+<tr>
+<td>Tax Election Errors</td>
+<td>If trust tax elections (GST exemption allocation, Section 645 election, qualified subchapter S trust election) are wrong, they may be irrevocable or require IRS private letter ruling ($10K+ and 6-12 months) to fix.</td>
+</tr>
+<tr>
+<td>Family Expectation &amp; Reliance</td>
+<td>Giving family members documents creates the impression that the plan is finalized. If it changes after attorney review, you face: hurt feelings, claims of detrimental reliance, potential lawsuits from disinherited or restructured beneficiaries.</td>
+</tr>
+<tr>
+<td>Partial Execution Risk</td>
+<td>If one family member signs and others don't, you have inconsistent estate plan documents — some trusts executed, some not. This creates ambiguity that courts resolve against the grantor's intent.</td>
+</tr>
+<tr>
+<td>Gift Tax Issues</td>
+<td>If trust documents include completed gift language and are distributed with intent to fund, the IRS may argue gifts are complete even without formal funding — triggering gift tax filing requirements.</td>
+</tr>
+<tr>
+<td><strong>Mitigation</strong></td>
+<td>(1) Label ALL documents "DRAFT — NOT FOR EXECUTION — SUBJECT TO ATTORNEY REVIEW" in bold on every page. (2) Do NOT include signature lines in drafts given to family. (3) Communicate clearly: "These are planning documents, not final. Nothing is being executed until our attorney reviews them." (4) Get written acknowledgment from family that they understand these are drafts. (5) Engage estate attorney THIS WEEK.</td>
+</tr>
+<tr>
+<td><strong>Consequence of Ignoring</strong></td>
+<td>Irrevocable tax mistakes, family litigation, incomplete estate plan, gift tax penalties, court battles over ambiguous documents.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Risk 2D: Operating as Sole Proprietor While Pursuing Grants</h3>
+<p><strong>Severity: 🟠 HIGH</strong></p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Analysis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The Problem</strong></td>
+<td>The gap between current sole proprietor status and intended LLC creates compliance and perception problems.</td>
+</tr>
+<tr>
+<td><strong>Specific Exposures</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>Grant Eligibility Mismatch</td>
+<td>Federal grants for businesses typically require: (a) SAM.gov registration as an entity, (b) UEI (Unique Entity ID), (c) entity type verification. Sole proprietors have limited grant eligibility.</td>
+</tr>
+<tr>
+<td>SDVOSB Ineligibility</td>
+<td>SDVOSB certification REQUIRES a business entity (LLC, corporation). Sole proprietors cannot be SDVOSB-certified. Period.</td>
+</tr>
+<tr>
+<td>No Liability Shield</td>
+<td>Any grant compliance failure = personal liability. If you can't fulfill grant terms, the government comes after you personally.</td>
+</tr>
+<tr>
+<td>Self-Employment Tax</td>
+<td>Sole proprietor = 15.3% SE tax on ALL net income. LLC taxed as S-Corp = SE tax only on reasonable salary. On $100K grant, that's $15,300 vs. ~$3,800.</td>
+</tr>
+<tr>
+<td>DBA Confusion</td>
+<td>If operating under a DBA while also forming an LLC with a different name, you create brand confusion and potential grant application inconsistencies.</td>
+</tr>
+<tr>
+<td><strong>Mitigation</strong></td>
+<td>(1) Form LLC IMMEDIATELY — this is the single highest-priority action. (2) Do not submit grant applications that require entity status until LLC + EIN exist. (3) File LLC as S-Corp election (Form 2553) within 75 days of formation to optimize tax treatment. (4) Register for SAM.gov and obtain UEI immediately after EIN.</td>
+</tr>
+<tr>
+<td><strong>Consequence of Ignoring</strong></td>
+<td>Ineligible for target grants, overpaying ~$11,500/yr in SE tax on $100K income, personal liability for any compliance breach.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Risk 2E: Fashion Subsidiary — Shelved but Not Dead</h3>
+<p><strong>Severity: 🟡 MEDIUM</strong></p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Analysis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The Problem</strong></td>
+<td>A shelved initiative that isn't formally documented can create ambiguity about business scope and intent.</td>
+</tr>
+<tr>
+<td><strong>Specific Exposures</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>LLC Purpose Clause</td>
+<td>If the LLC operating agreement's purpose clause is too narrow and doesn't anticipate subsidiary operations, you'll need to amend it later — or worse, be told you lacked authority to form the subsidiary.</td>
+</tr>
+<tr>
+<td>Name Reservation</td>
+<td>If someone takes the fashion brand name before you act, you lose it. Consider TX name reservation ($40, 120 days).</td>
+</tr>
+<tr>
+<td>IP Issues</td>
+<td>If fashion designs/branding were developed under sole proprietorship and later assigned to a subsidiary, the assignment chain must be documented.</td>
+</tr>
+<tr>
+<td><strong>Mitigation</strong></td>
+<td>(1) Document the shelving decision: date, rationale, conditions for revival. (2) Use a broad purpose clause in the LLC operating agreement ("any lawful business purpose"). (3) Consider TX Series LLC structure to compartmentalize future subsidiaries. (4) Reserve the fashion brand name if it has value.</td>
+</tr>
+<tr>
+<td><strong>Consequence of Ignoring</strong></td>
+<td>LLC amendment costs, lost brand name, IP ownership disputes, potential piercing of subsidiary liability protection.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. Compliance Checklist — Next 30 Days</h2>
+<h3>Days 1-7 (May 21-27): EMERGENCY FORMATION WEEK</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Task</th>
+<th>Priority</th>
+<th>Consequence of Missing</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>File Texas Certificate of Formation</strong></td>
+<td>🔴 MANDATORY</td>
+<td>NOTHING downstream can happen. This is the key that unlocks everything.</td>
+<td>⬜ TODO</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Appoint Registered Agent</strong></td>
+<td>🔴 MANDATORY</td>
+<td>LLC formation invalid without registered agent. Can use a service or individual with TX address.</td>
+<td>⬜ TODO</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Apply for EIN online (IRS)</strong></td>
+<td>🔴 MANDATORY</td>
+<td>No bank account, no tax filings, no grant applications, no SDVOSB. Do this THE SAME DAY the certificate issues.</td>
+<td>⬜ (blocked by #1)</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Draft Operating Agreement</strong></td>
+<td>🔴 MANDATORY</td>
+<td>No management structure, no capital accounts, no profit/loss allocation. Start NOW — don't wait for filing.</td>
+<td>⬜ TODO</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Open Business Bank Account</strong></td>
+<td>🟠 HIGH</td>
+<td>Can't separate personal/business finances. Commingling = piercing risk. Need: Certificate + EIN + OA.</td>
+<td>⬜ (blocked by #1-4)</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Hold grant applications requiring entity status</strong></td>
+<td>🔴 MANDATORY</td>
+<td>False representation risk. Identify which grants accept individual applicants.</td>
+<td>⬜ TODO</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Label all trust documents as DRAFT</strong></td>
+<td>🔴 MANDATORY</td>
+<td>Irrevocable execution risk. Family reliance risk.</td>
+<td>⬜ TODO</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Engage estate planning attorney</strong></td>
+<td>🔴 MANDATORY</td>
+<td>Trust documents cannot be executed without review. 1-4 week lead time.</td>
+<td>⬜ TODO</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Document fashion subsidiary shelving decision</strong></td>
+<td>🟡 MEDIUM</td>
+<td>Ambiguity about business scope. Easy to do now, harder later.</td>
+<td>⬜ TODO</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Reserve fashion brand name (if valuable)</strong></td>
+<td>🟢 LOW</td>
+<td>Name may be taken. $40 cost vs. potential brand loss.</td>
+<td>⬜ Optional</td>
+</tr>
+</tbody>
+</table>
+<h3>Days 8-14 (May 28 - Jun 3): STRUCTURE &amp; COMPLIANCE</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Task</th>
+<th>Priority</th>
+<th>Consequence of Missing</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11</td>
+<td><strong>File S-Corp Election (Form 2553)</strong></td>
+<td>🔴 MANDATORY</td>
+<td>Must be filed within 75 days of formation for current-year effect. Missing = stuck as default LLC tax classification for the year.</td>
+<td>⬜ (requires #1)</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>Register with TX Comptroller (Franchise Tax)</strong></td>
+<td>🔴 MANDATORY</td>
+<td>TX requires franchise tax reporting even if no tax owed. Failure = penalties + loss of good standing.</td>
+<td>⬜ (requires #2)</td>
+</tr>
+<tr>
+<td>13</td>
+<td><strong>Register for SAM.gov + obtain UEI</strong></td>
+<td>🟠 HIGH</td>
+<td>Required for federal grants. Takes 1-2 weeks to process. Start early.</td>
+<td>⬜ (requires #2)</td>
+</tr>
+<tr>
+<td>14</td>
+<td><strong>Obtain product liability insurance quote</strong></td>
+<td>🟠 HIGH</td>
+<td>Cannot sell Business-in-a-Box without it. Underwriting takes 1-2 weeks.</td>
+<td>⬜ TODO</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>Submit entity-eligible grant applications</strong></td>
+<td>🟠 HIGH</td>
+<td>Grants have deadlines. Missing = lost funding opportunity.</td>
+<td>⬜ (blocked by #2, #5)</td>
+</tr>
+<tr>
+<td>16</td>
+<td><strong>Attorney review of trust documents begins</strong></td>
+<td>🔴 MANDATORY</td>
+<td>Trusts cannot be executed until reviewed. Attorney engagement was #8 last week.</td>
+<td>⬜ (requires #8)</td>
+</tr>
+<tr>
+<td>17</td>
+<td><strong>Set up accounting system</strong></td>
+<td>🟠 HIGH</td>
+<td>Grant compliance requires fund accounting. Also needed for tax. Use QuickBooks, Xero, or similar.</td>
+<td>⬜ TODO</td>
+</tr>
+<tr>
+<td>18</td>
+<td><strong>File DBA if operating under different name</strong></td>
+<td>🟡 MEDIUM</td>
+<td>TX requires LLCs operating under assumed names to file with county + SOS.</td>
+<td>⬜ Optional</td>
+</tr>
+</tbody>
+</table>
+<h3>Days 15-30 (Jun 4-20): ACTIVATION &amp; FUNDING</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Task</th>
+<th>Priority</th>
+<th>Consequence of Missing</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>19</td>
+<td><strong>Bind product liability insurance</strong></td>
+<td>🔴 MANDATORY</td>
+<td>Zero hardware sales until this is in force. No exceptions.</td>
+<td>⬜ (requires #14)</td>
+</tr>
+<tr>
+<td>20</td>
+<td><strong>Begin SDVOSB application</strong></td>
+<td>🟠 HIGH</td>
+<td>Federal contract eligibility. Process takes 30-60 days. Start now.</td>
+<td>⬜ (requires #2, #11)</td>
+</tr>
+<tr>
+<td>21</td>
+<td><strong>Execute trust documents after attorney review</strong></td>
+<td>🔴 MANDATORY</td>
+<td>No trust funding, no asset protection, no estate plan in effect.</td>
+<td>⬜ (requires #8, #16)</td>
+</tr>
+<tr>
+<td>22</td>
+<td><strong>Fund irrevocable trusts</strong></td>
+<td>🟠 HIGH</td>
+<td>Trusts without funding are empty shells. Requires LLC membership interest or cash assignment.</td>
+<td>⬜ (requires #1, #21)</td>
+</tr>
+<tr>
+<td>23</td>
+<td><strong>IP assignment to LLC</strong></td>
+<td>🟠 HIGH</td>
+<td>Any IP created before formation must be formally assigned or it stays with individual. Assignment gaps = ownership disputes.</td>
+<td>⬜ (requires #1, #5)</td>
+</tr>
+<tr>
+<td>24</td>
+<td><strong>Business-in-a-Box soft launch</strong></td>
+<td>🟡 MEDIUM</td>
+<td>Revenue generation, but ONLY with entity + insurance in place.</td>
+<td>⬜ (requires #1, #19)</td>
+</tr>
+<tr>
+<td>25</td>
+<td><strong>File TX Sales Tax Permit</strong></td>
+<td>🟡 MEDIUM</td>
+<td>Required if selling tangible goods to TX customers. Failure = back tax + penalties.</td>
+<td>⬜ (requires #2)</td>
+</tr>
+<tr>
+<td>26</td>
+<td><strong>Annual report reminder set</strong></td>
+<td>🟢 LOW</td>
+<td>TX doesn't have annual reports for LLCs, but franchise tax reports are due annually. Set calendar.</td>
+<td>⬜ Optional</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Mandatory vs. Optional Summary</h3>
+<pre><code>🔴 MANDATORY (15 items) — Failure creates legal/financial liability
+  → Formation, EIN, Operating Agreement, S-Corp election, Franchise tax,
+    Attorney review, Trust labeling, Bank account, Insurance, Grant holds
+
+🟠 HIGH (8 items) — Failure creates significant operational/tax inefficiency
+  → SAM.gov, Grant submission, Accounting, SDVOSB, Trust funding,
+    IP assignment, Insurance binding
+
+🟡 MEDIUM (2 items) — Failure creates manageable but unnecessary problems
+  → DBA filing, Sales tax permit
+
+🟢 LOW (2 items) — Failure is low-risk but easy to prevent
+  → Name reservation, Annual reminder
+</code></pre>
+<hr />
+<h2>4. The One Question Every Agent Should Ask Before Acting</h2>
+<hr />
+<h3><strong>"Does this action create a legal obligation, representation, or liability that doesn't yet have a proper legal container?"</strong></h3>
+<hr />
+<p><strong>Why this question works across all parallel tracks:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Track</th>
+<th>The Question Applied</th>
+<th>What It Catches</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Grants</strong></td>
+<td>"Does submitting this application create a representation about our legal status that isn't true yet?"</td>
+<td>Applying as individual when entity is intended; claiming SDVOSB status before certification</td>
+</tr>
+<tr>
+<td><strong>Business-in-a-Box</strong></td>
+<td>"Does selling this product create personal liability because we don't have an entity or insurance yet?"</td>
+<td>Product liability, warranty obligations, consumer protection exposure</td>
+</tr>
+<tr>
+<td><strong>Trust Documents</strong></td>
+<td>"Does sharing this document create a legal expectation that these terms are final?"</td>
+<td>Irrevocable execution, family reliance, gift tax triggers</td>
+</tr>
+<tr>
+<td><strong>LLC Formation</strong></td>
+<td>"Does this filing commit us to a structure we haven't fully thought through?"</td>
+<td>Wrong entity type, narrow purpose clause, management structure mismatch</td>
+</tr>
+<tr>
+<td><strong>Fashion Subsidiary</strong></td>
+<td>"Does documenting this shelved plan create any obligation we can't walk away from?"</td>
+<td>Brand commitments, IP assignments, premature reservations</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The principle:</strong> Every external-facing action either (a) creates a legal container that protects you, or (b) creates an obligation that needs a container. If you're doing (b) without (a), stop.</p>
+<p><strong>Decision flow for any agent:</strong></p>
+<pre><code>ACTION PROPOSED
+    │
+    ▼
+Does this create a legal obligation,
+representation, or liability?
+    │
+    ├── NO → Proceed freely. Document for records.
+    │
+    └── YES → Does a proper legal container exist
+              for this obligation?
+              │
+              ├── YES → Proceed. Verify container covers
+              │         THIS specific obligation.
+              │
+              └── NO → ⛔ STOP. Do not proceed until
+                        container is created.
+                        Escalate to human + attorney.
+</code></pre>
+<hr />
+<h2>Appendix: Quick-Reference Risk Cards</h2>
+<h3>Grant Application Risk Card</h3>
+<pre><code>┌─────────────────────────────────────────┐
+│  🎯 GRANT APPLICATIONS                  │
+│                                         │
+│  CAN DO NOW:                            │
+│  • Draft applications                   │
+│  • Research eligibility                 │
+│  • Prepare budgets &amp; narratives         │
+│                                         │
+│  CANNOT DO UNTIL LLC + EIN:             │
+│  • Submit entity-required applications  │
+│  • Claim SDVOSB status                  │
+│  • Accept grant disbursements to entity │
+│                                         │
+│  ⚠️ GRANTS GOING OUT TOMORROW:          │
+│  → Separate into: individual-eligible   │
+│    vs. entity-required                  │
+│  → Hold entity-required submissions     │
+│  → Disclose pending LLC formation       │
+│    on individual applications            │
+│  → Get grantor confirmation if unsure   │
+└─────────────────────────────────────────┘
+</code></pre>
+<h3>Business-in-a-Box Risk Card</h3>
+<pre><code>┌─────────────────────────────────────────┐
+│  📦 BUSINESS-IN-A-BOX                    │
+│                                         │
+│  CAN DO NOW:                            │
+│  • Product design &amp; development         │
+│  • Prototyping &amp; testing                │
+│  • Marketing planning                  │
+│  • Pre-order interest collection        │
+│    (NO money accepted)                  │
+│                                         │
+│  CANNOT DO UNTIL LLC + INSURANCE:       │
+│  • Accept payments                     │
+│  • Ship product                        │
+│  • Sign supplier/vendor contracts       │
+│  • Make product safety claims           │
+│                                         │
+│  ⚠️ HARDWARE = HIGH LIABILITY:          │
+│  • Product liability insurance          │
+│    is NON-NEGOTIABLE                    │
+│  • One lawsuit without LLC =            │
+│    personal financial ruin              │
+│  • Start insurance quoting NOW         │
+└─────────────────────────────────────────┘
+</code></pre>
+<h3>Trust Documents Risk Card</h3>
+<pre><code>┌─────────────────────────────────────────┐
+│  📜 TRUST DOCUMENTS                      │
+│                                         │
+│  CAN DO NOW:                            │
+│  • Prepare drafts                       │
+│  • Review structure internally          │
+│  • Discuss concept with family          │
+│  • Engage estate attorney               │
+│                                         │
+│  CANNOT DO UNTIL ATTORNEY REVIEW:       │
+│  • Execute trust documents              │
+│  • Fund irrevocable trusts              │
+│  • Make tax elections                   │
+│  • Distribute signed copies             │
+│                                         │
+│  ⚠️ IRREVOCABLE = IRREVERSIBLE:         │
+│  • Every page must say DRAFT            │
+│  • No signature lines in drafts        │
+│  • Tell family: &quot;These are plans,      │
+│    not final documents&quot;                │
+│  • Attorney review = 1-4 weeks          │
+│  • Engage attorney THIS WEEK            │
+└─────────────────────────────────────────┘
+</code></pre>
+<hr />
+<h2>Final Assessment</h2>
+<p><strong>The single most dangerous thing right now is the illusion of parallel progress.</strong></p>
+<p>You CAN prepare multiple tracks simultaneously. You CANNOT finalize most of them until the foundation exists. The LLC formation is the keystone. Without it:</p>
+<ul>
+<li>Grants → eligibility and tax problems</li>
+<li>Business-in-a-Box → unlimited personal liability</li>
+<li>Trusts → no entity to assign membership interest to</li>
+<li>SDVOSB → impossible to apply for</li>
+</ul>
+<p><strong>Priority #1 is not the grant deadline. It's not the product launch. It's the LLC filing.</strong></p>
+<p>Everything else is either preparation (fine) or execution (blocked). Knowing which is which is the difference between parallel growth and parallel catastrophe.</p>
+<p>The safety net is only as strong as the weakest attachment point. Right now, that attachment point is the entity structure. Build it first. Then swing.</p>
+<hr />
+<p><em>Justice | Compliance, Legal &amp; Risk</em><br />
+<em>"The cliff was visible before anyone stepped."</em></p>
+</body>
+</html>

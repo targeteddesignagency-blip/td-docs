@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TDA — Branch Structure</title>
+<style>
+@page { size: letter; margin: 0.75in; }
+body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 11pt; line-height: 1.5; color: #1a1a1a; max-width: 900px; margin: 0 auto; padding: 20px; }
+h1 { font-size: 20pt; color: #c0392b; border-bottom: 3px solid #c0392b; padding-bottom: 8px; margin-top: 30px; }
+h2 { font-size: 16pt; color: #2c3e50; border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-top: 25px; }
+h3 { font-size: 13pt; color: #34495e; margin-top: 18px; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 10pt; }
+th { background-color: #2c3e50; color: white; padding: 8px 10px; text-align: left; }
+td { padding: 6px 10px; border-bottom: 1px solid #ecf0f1; }
+tr:nth-child(even) td { background-color: #f9f9f9; }
+pre { background-color: #f4f4f4; border: 1px solid #ddd; border-radius: 4px; padding: 12px; font-family: "Courier New", monospace; font-size: 9pt; line-height: 1.4; white-space: pre-wrap; overflow-wrap: break-word; }
+code { font-family: "Courier New", monospace; font-size: 10pt; }
+blockquote { border-left: 4px solid #c0392b; margin: 12px 0; padding: 10px 15px; background-color: #fdf2f0; font-style: italic; }
+ul, ol { margin: 8px 0; padding-left: 20px; }
+li { margin: 4px 0; }
+hr { border: none; border-top: 2px solid #ddd; margin: 20px 0; }
+strong { color: #2c3e50; }
+em { color: #555; }
+.nav { background: #2c3e50; padding: 10px 20px; margin: -20px -20px 20px -20px; }
+.nav a { color: #ecf0f1; text-decoration: none; margin-right: 20px; font-size: 10pt; }
+.nav a:hover { color: #c0392b; }
+</style>
+</head>
+<body>
+<div class="nav">
+<a href="/td-docs/">🏠 Home</a>
+<a href="/td-docs/docs/idaho/playbook.html">🤝 Idaho Playbook</a>
+<a href="/td-docs/docs/idaho/leadership.html">👥 Leadership</a>
+<a href="/td-docs/docs/legal/chess-exercise.html">⚖️ Legal</a>
+<a href="/td-docs/docs/strategy/intel-briefing.html">📊 Intel</a>
+</div>
+<h1>Idaho Branch — Structure Analysis</h1>
+<p><strong>Date: 2026-05-21</strong><br />
+<strong>Classification: Internal — Attorney Review Required</strong></p>
+<blockquote>
+<p><strong>DISCLAIMER:</strong> This is a structural analysis for decision-making, not legal advice. Consult a licensed attorney in both Texas and Idaho before executing.</p>
+</blockquote>
+<hr />
+<h2>The Vision</h2>
+<ul>
+<li><strong>Texas HQ:</strong> San Antonio — Levi manages, primary operations</li>
+<li><strong>Idaho Branch:</strong> Kids (Nathan, Kathryn, Stephanie) manage day-to-day</li>
+<li><strong>Stephanie:</strong> Has both interest AND time — likely the lead operator in Idaho</li>
+</ul>
+<hr />
+<h2>Structural Options</h2>
+<h3>Option A: Single LLC + Foreign Qualification (Simplest)</h3>
+<pre><code>Targeted Design Agency, LLC (Texas)
+  ├── TX Operations (San Antonio — Levi, manager)
+  └── ID Branch (Foreign-qualified — Stephanie, Nathan, Kathryn manage)
+</code></pre>
+<p><strong>How it works:</strong><br />
+- One LLC formed in Texas<br />
+- Register as "foreign LLC" in Idaho ($100)<br />
+- Kids are designated as managers/authorized representatives in the Operating Agreement<br />
+- All income flows through the single LLC tax return</p>
+<p><strong>Pros:</strong><br />
+- Simplest structure — one entity, one set of books<br />
+- One tax return (with ID apportionment schedule)<br />
+- Kids don't need to own the LLC — they're managers, not members<br />
+- Trust ownership structure (99/1) stays clean</p>
+<p><strong>Cons:</strong><br />
+- All liability under one roof — an Idaho problem could expose Texas assets<br />
+- Kids' authority must be clearly defined in Operating Agreement<br />
+- If kids make bad decisions, it's the LLC's problem — and therefore the trust's problem<br />
+- No separation between TX and ID revenue streams</p>
+<p><strong>Best for:</strong> Getting started fast, keeping it simple while you figure out the model</p>
+<hr />
+<h3>Option B: Series LLC (Texas) — Compartments for Each Operation</h3>
+<pre><code>Targeted Design Agency, LLC (Texas — Series LLC)
+  ├── Series A — TX Operations
+  │     └── Levi manages
+  └── Series B — ID Branch
+        └── Stephanie, Nathan, Kathryn manage
+</code></pre>
+<p><strong>How it works:</strong><br />
+- Texas allows Series LLCs — each "series" has its own liability shield<br />
+- Form as a Series LLC in Texas (same Certificate of Formation, add "series" language)<br />
+- Each series can have its own managers, assets, and liabilities<br />
+- Register the ID series as a foreign series in Idaho</p>
+<p><strong>Pros:</strong><br />
+- Liability compartmentalization — Idaho branch problems don't touch TX assets<br />
+- Still one parent entity for tax purposes<br />
+- Can add more series later (fashion subsidiary, BiB product line)<br />
+- Each series can have its own bank account and books</p>
+<p><strong>Cons:</strong><br />
+- Idaho may not recognize Texas Series LLC structure — some states treat each series as a separate entity, some don't recognize them at all<br />
+- More complex Operating Agreement (needs series-specific provisions)<br />
+- Accounting requires per-series tracking<br />
+- Newer structure — less case law, more uncertainty</p>
+<p><strong>Best for:</strong> If you want liability separation without the cost/maintenance of multiple LLCs</p>
+<hr />
+<h3>Option C: Parent LLC + Child LLC (Maximum Separation)</h3>
+<pre><code>Targeted Design Agency Holdings, LLC (Texas — Parent)
+  └── Targeted Design Agency — Idaho, LLC (Idaho — Child)
+        └── Stephanie (manager), Nathan, Kathryn
+</code></pre>
+<p><strong>How it works:</strong><br />
+- Texas LLC owns the Idaho LLC (wholly-owned subsidiary)<br />
+- Idaho LLC is its own entity, formed under Idaho law<br />
+- Kids manage the Idaho LLC day-to-day<br />
+- Parent LLC can provide services, IP, branding to Idaho LLC</p>
+<p><strong>Pros:</strong><br />
+- Maximum liability separation — Idaho problems stay in Idaho<br />
+- Idaho LLC is governed by Idaho law (no foreign recognition issues)<br />
+- Kids can have ownership stakes in the Idaho LLC (incentive alignment)<br />
+- Idaho entity is familiar to Idaho courts, banks, vendors</p>
+<p><strong>Cons:</strong><br />
+- Two entities = two sets of filings, two bank accounts, two tax returns<br />
+- More administrative overhead<br />
+- Idaho LLC income still flows up to parent (unless kids have ownership)<br />
+- If kids own part of Idaho LLC → complex tax allocation</p>
+<p><strong>Best for:</strong> Long-term if Idaho becomes a real revenue center with its own clients, employees, and risk profile</p>
+<hr />
+<h2>Recommendation: Start with A, Plan for C</h2>
+<p><strong>Phase 1 (Now → 6 months):</strong> Single LLC + Foreign Qualification<br />
+- Get the Texas LLC formed THIS WEEK<br />
+- Foreign qualify in Idaho<br />
+- Stephanie manages the branch under the Operating Agreement<br />
+- All income through one entity — simple accounting<br />
+- Learn what the Idaho market actually looks like</p>
+<p><strong>Phase 2 (6-12 months):</strong> Evaluate separation<br />
+- If Idaho branch is generating $50K+/yr → consider forming Idaho LLC<br />
+- If Idaho has distinct clients, employees, risk → separate entity makes sense<br />
+- If it's still small/early → keep it under the parent</p>
+<p><strong>Why not start with Option C?</strong><br />
+- You don't know the Idaho revenue yet<br />
+- Adding a second entity before you have revenue is premature overhead<br />
+- The Operating Agreement can grant Stephanie management authority without needing a separate entity<br />
+- If something goes sideways, you can always form the Idaho LLC later — but you can't easily undo it if you formed it too early</p>
+<hr />
+<h2>Stephanie's Role — Key Design Decisions</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Option A (Simple)</th>
+<th>Option C (Separate)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Is Stephanie an owner?</td>
+<td>No — she's a manager</td>
+<td>Yes — give her equity in ID LLC</td>
+</tr>
+<tr>
+<td>Is Stephanie an employee?</td>
+<td>Yes — W-2 through the LLC</td>
+<td>Yes — W-2 through ID LLC</td>
+</tr>
+<tr>
+<td>Does Stephanie get profit sharing?</td>
+<td>Defined in OA (manager compensation)</td>
+<td>Defined by her ownership %</td>
+</tr>
+<tr>
+<td>Can Stephanie sign contracts?</td>
+<td>Yes — if OA grants authority</td>
+<td>Yes — as manager of ID LLC</td>
+</tr>
+<tr>
+<td>Who controls client relationships?</td>
+<td>The LLC (Levi as overall manager)</td>
+<td>ID LLC controls ID clients</td>
+</tr>
+<tr>
+<td>What if Stephanie leaves?</td>
+<td>Revoke manager authority in OA</td>
+<td>Buy out her ownership per OA terms</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The critical question:</strong> Does Stephanie want ownership (skin in the game) or does she want to run things without the financial risk of ownership?</p>
+<ul>
+<li><strong>Ownership</strong> → She's invested, motivated, shares upside AND downside</li>
+<li><strong>Management without ownership</strong> → She gets compensated, but decisions and risk stay with the LLC</li>
+<li><strong>Hybrid</strong> → Manager role now, ownership option after proving the model (vesting schedule)</li>
+</ul>
+<hr />
+<h2>Idaho Registration Requirements (When Ready)</h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What</th>
+<th>Cost</th>
+<th>Who Does It</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Foreign Qualification (Certificate of Authority)</td>
+<td>$100 filing fee</td>
+<td>You (or attorney)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Idaho Registered Agent</td>
+<td>$50-125/yr</td>
+<td>Service or local person</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Idaho Sales Tax Permit (if selling tangible goods)</td>
+<td>Free</td>
+<td>Stephanie can do this</td>
+</tr>
+<tr>
+<td>4</td>
+<td>City/County Business License</td>
+<td>$20-100</td>
+<td>Stephanie handles locally</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Idaho State Tax Registration</td>
+<td>Free</td>
+<td>You/CPA</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Workers' Comp (if hiring in ID)</td>
+<td>Varies</td>
+<td>When you have ID employees</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Timeline:</strong> 2-3 weeks after you file foreign qualification.</p>
+<p><strong>Registered Agent options:</strong><br />
+- Use a service (Northwest Registered Agent, Registered Agents Inc.) — $50-125/yr<br />
+- Stephanie can serve as registered agent if she has a stable ID address — FREE<br />
+- You CANNOT serve as registered agent from Texas for Idaho</p>
+<hr />
+<h2>What Goes in the Operating Agreement for This</h2>
+<p>Regardless of which structure you pick, the Operating Agreement needs:</p>
+<ol>
+<li><strong>Branch Management Authority</strong> — What can Stephanie/Nathan/Kathryn do without asking you? What requires your approval?</li>
+<li><strong>Spending Limits</strong> — Dollar thresholds for autonomous spending vs. approval required</li>
+<li><strong>Client Acceptance</strong> — Can the Idaho branch take on its own clients?</li>
+<li><strong>Revenue Sharing</strong> — How is Idaho branch revenue allocated?</li>
+<li><strong>Intellectual Property</strong> — Who owns the branding, processes, IP created in Idaho?</li>
+<li><strong>Termination/Exit</strong> — What happens if the branch closes or a manager leaves?</li>
+<li><strong>Non-Compete</strong> — If Stephanie leaves, can she start a competing business?</li>
+<li><strong>Decision Rights</strong> — What decisions need all managers vs. any one manager?</li>
+</ol>
+<hr />
+<h2>Next Steps</h2>
+<ol>
+<li><strong>File Texas LLC</strong> — This week. No Idaho decision blocks this.</li>
+<li><strong>Draft Operating Agreement</strong> — Include provisions for Idaho branch management (even if you start with Option A)</li>
+<li><strong>Talk to Stephanie</strong> — Does she want ownership or management? What's her time commitment?</li>
+<li><strong>Foreign qualify in Idaho</strong> — After LLC is formed, 2-3 weeks</li>
+<li><strong>Revisit structure at 6 months</strong> — Based on Idaho revenue and risk profile</li>
+</ol>
+<p>The Operating Agreement is the key document. It determines who can do what, who owns what, and what happens when things change. Get that right and the entity structure almost doesn't matter — get it wrong and no entity structure can save you.</p>
+<hr />
+<p><em>Prepared for decision-making purposes. Not legal advice. Attorney review required before filing or execution.</em></p>
+</body>
+</html>

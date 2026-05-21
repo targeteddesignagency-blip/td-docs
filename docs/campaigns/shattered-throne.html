@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TDA — Shattered Throne</title>
+<style>
+@page { size: letter; margin: 0.75in; }
+body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 11pt; line-height: 1.5; color: #1a1a1a; max-width: 900px; margin: 0 auto; padding: 20px; }
+h1 { font-size: 20pt; color: #c0392b; border-bottom: 3px solid #c0392b; padding-bottom: 8px; margin-top: 30px; }
+h2 { font-size: 16pt; color: #2c3e50; border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-top: 25px; }
+h3 { font-size: 13pt; color: #34495e; margin-top: 18px; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 10pt; }
+th { background-color: #2c3e50; color: white; padding: 8px 10px; text-align: left; }
+td { padding: 6px 10px; border-bottom: 1px solid #ecf0f1; }
+tr:nth-child(even) td { background-color: #f9f9f9; }
+pre { background-color: #f4f4f4; border: 1px solid #ddd; border-radius: 4px; padding: 12px; font-family: "Courier New", monospace; font-size: 9pt; line-height: 1.4; white-space: pre-wrap; overflow-wrap: break-word; }
+code { font-family: "Courier New", monospace; font-size: 10pt; }
+blockquote { border-left: 4px solid #c0392b; margin: 12px 0; padding: 10px 15px; background-color: #fdf2f0; font-style: italic; }
+ul, ol { margin: 8px 0; padding-left: 20px; }
+li { margin: 4px 0; }
+hr { border: none; border-top: 2px solid #ddd; margin: 20px 0; }
+strong { color: #2c3e50; }
+em { color: #555; }
+.nav { background: #2c3e50; padding: 10px 20px; margin: -20px -20px 20px -20px; }
+.nav a { color: #ecf0f1; text-decoration: none; margin-right: 20px; font-size: 10pt; }
+.nav a:hover { color: #c0392b; }
+</style>
+</head>
+<body>
+<div class="nav">
+<a href="/td-docs/">🏠 Home</a>
+<a href="/td-docs/docs/idaho/playbook.html">🤝 Idaho Playbook</a>
+<a href="/td-docs/docs/idaho/leadership.html">👥 Leadership</a>
+<a href="/td-docs/docs/legal/chess-exercise.html">⚖️ Legal</a>
+<a href="/td-docs/docs/strategy/intel-briefing.html">📊 Intel</a>
+</div>
+<div style="background:#1a4a3a;color:#4ecca3;padding:15px;border-radius:8px;margin:20px 0;text-align:center;font-size:14pt;"><a href="shattered-throne.pdf" style="color:#fff;text-decoration:none;font-weight:bold;">📖 Download PDF</a></div>
+<div style="background:#1a4a3a;color:#4ecca3;padding:15px;border-radius:8px;margin:20px 0;text-align:center;font-size:14pt;"><a href="shattered-throne.pdf" style="color:#fff;text-decoration:none;font-weight:bold;">📖 Download PDF</a></div>
+<h1>The Shattered Throne</h1>
+<h2>A D&amp;D 5th Edition Campaign for Levels 1-10</h2>
+<hr />
+<h1>CAMPAIGN OVERVIEW</h1>
+<p><strong>Setting:</strong> The fallen kingdom of Valdoria<br />
+<strong>Tone:</strong> Dark fantasy with gothic horror<br />
+<strong>Levels:</strong> 1-10<br />
+<strong>Players:</strong> 4-5 recommended</p>
+<p>Three hundred years ago, King Valdris the Just sat upon the Shattered Throne — a divine artifact that warded the borders of Valdoria against the darkness beyond. When a desperate ritual cracked the throne, reality tore open. Horrors poured through the rifts. The kingdom fell in a single night.</p>
+<p>Now, the curse holds the land in twilight. The dead walk. The forests are alive with malice. Ancient war machines wander berserk. And in the ruined capital, the King of Ash still sits upon his broken throne, holding the fragments together with necromantic will — keeping the rifts from swallowing the world entirely.</p>
+<p>The players are strangers drawn to the border town of Hollow Creek by rumor, necessity, or fate. They will discover that saving Valdoria means confronting not just the horrors, but the truth of what shattered the throne — and deciding whether it should be restored at all.</p>
+<hr />
+<h1>ACT 1: THE DYING LIGHT (Levels 1-4)</h1>
+<h2>Chapter 1: Arrival at Hollow Creek</h2>
+<h3>The Hook</h3>
+<p>The players arrive in Hollow Creek, a logging town on Valdoria's western border. They've each come for different reasons:</p>
+<ul>
+<li><strong>The Mercenary:</strong> Hired by a merchant caravan that refuses to go further east</li>
+<li><strong>The Seeker:</strong> Following rumors of ancient artifacts in the ruins</li>
+<li><strong>The Refugee:</strong> Fleeing something worse than the cursed land</li>
+<li><strong>The Devout:</strong> Sent by their order to investigate reports of undead east of the border</li>
+</ul>
+<h3>Hollow Creek</h3>
+<p><strong>Population:</strong> ~400 (nervous, suspicious of strangers)<br />
+<strong>Government:</strong> Lord Vance (actually a Shattered Doppelganger)<br />
+<strong>Key Locations:</strong><br />
+- <strong>The Dying Embers Inn</strong> — Only inn, run by Maren Blackwood's cousin, Aldith Stone (human woman, 40s, knows more than she says)<br />
+- <strong>The Timber Hall</strong> — Lord Vance's manor, heavily guarded<br />
+- <strong>The Shrine of the Morninglord</strong> — Abandoned, desecrated altar<br />
+- <strong>The Mill</strong> — Operational but the miller hasn't been seen in days<br />
+- <strong>The Creek</strong> — The water runs black at night</p>
+<h3>The Disappearances</h3>
+<p>Over the past two weeks, six people have vanished:<br />
+1. <strong>Tommas the Miller</strong> — Last seen walking toward the creek at dusk<br />
+2. <strong>Elara the Herbalist</strong> — Her cottage was found empty, herbs still drying<br />
+3. <strong>Three lumberjacks</strong> — Vanished from the forest, tools left behind<br />
+4. <strong>Sister Yvonne</strong> — The shrine's last caretaker, gone the night the altar was desecrated</p>
+<h3>Encounter: The Creek at Night (Level 1)</h3>
+<p>If the players investigate the creek at night, they encounter:</p>
+<p><strong>2 Creek Wraiths</strong> (see Monster Appendix) rising from the black water. They attack anyone who comes within 30 feet of the water's edge after dark.</p>
+<p><strong>Tactical Notes:</strong> The wraiths use the creek as cover. They emerge on their turn, attack, and submerge (total cover). Players must ready actions or find a way to trap them on land.</p>
+<p><strong>Loot:</strong> One wraith drops a corroded amulet bearing the Valdorian royal crest — the first clue that something from the old kingdom is stirring.</p>
+<hr />
+<h2>Chapter 2: The Lord Who Wasn't</h2>
+<h3>Investigation</h3>
+<p>The players can investigate Lord Vance through several approaches:</p>
+<ul>
+<li><strong>Social:</strong> Aldith and other townsfolk hint that Vance has changed — colder, more reclusive, never seen eating anymore</li>
+<li><strong>Infiltration:</strong> The manor is guarded by 4 Hollow Guards (see Monster Appendix) — former soldiers now undead</li>
+<li><strong>Mystical:</strong> A detect magic or similar spell reveals strong necromantic aura from the manor's upper floor</li>
+</ul>
+<h3>The Truth About Lord Vance</h3>
+<p>The real Lord Vance died three months ago. The creature wearing his face is a <strong>Shattered Doppelganger</strong> (see Monster Appendix) — an aberration that crawled through a rift and killed Vance, absorbing his memories and form. It's been feeding on townsfolk to sustain its disguise, sending the Hollow Guards to abduct people at night.</p>
+<p>The doppelganger is preparing a ritual to widen the rift beneath the manor, creating a permanent gateway for more of its kind.</p>
+<h3>Encounter: The Timber Hall (Level 2-3)</h3>
+<p><strong>Area 1 — Ground Floor:</strong> 4 Hollow Guards patrol in pairs. They fight mindlessly but retreat toward the basement if reduced to half HP.</p>
+<p><strong>Area 2 — Upper Floor:</strong> Lord Vance's chambers. A DC 15 Investigation reveals the real Vance's journal, describing his growing paranoia before he stopped writing. The window shows an unnatural purple glow from the basement.</p>
+<p><strong>Area 3 — The Basement:</strong> A rift crack pulses with violet light. The Shattered Doppelganger stands before it, mid-ritual. 2 Rift Wisps (see Monster Appendix) orbit the rift.</p>
+<h3>The Shattered Doppelganger Fight (Level 3)</h3>
+<p><strong>Shattered Doppelganger</strong> (CR 3, see Monster Appendix)<br />
+<strong>2 Rift Wisps</strong> (CR 1/2 each, see Monster Appendix)</p>
+<p><strong>Tactics:</strong> The doppelganger opens by using Face of the Fallen, appearing as a terrified Lord Vance begging for help. It attacks the most isolated party member with Shattered Grasp, then uses Rip Reality to create difficult terrain. At half HP, it drops its disguise and gains +2 to attacks. When it dies, the rift destabilizes but does NOT close — it narrows and goes dormant.</p>
+<p><strong>Loot:</strong><br />
+- Lord Vance's signet ring (proof of the impostor)<br />
+- A journal describing a "woman in the Thornwood" who knew about rifts<br />
+- 150 gp in assorted coinage</p>
+<hr />
+<h2>Chapter 3: The Hedge Witch</h2>
+<h3>Enter Maren Blackwood</h3>
+<p>After the doppelganger is defeated, the rift destabilizes but doesn't close. The players need someone who understands rift magic. Aldith directs them to her cousin Maren in the Thornwood.</p>
+<p><strong>Maren Blackwood</strong> — Human woman, early 60s, hedge witch. Lives alone in a cottage surrounded by thorned vines that part only for those she permits. Sharp tongue, warm heart, and a terrible secret.</p>
+<p>Maren can temporarily seal the rift in Hollow Creek using a ritual that requires:<br />
+1. Moonstone dust (available from her stores)<br />
+2. The blood of a willing creature (any PC can volunteer — costs 1d6 HP, heals at next rest)<br />
+3. An hour of chanting under the moon</p>
+<p>She agrees to help but is visibly shaken by the rift's presence. She knows these rifts — and she'll say no more until the players earn her trust.</p>
+<h3>The Thornwood (Level 3-4)</h3>
+<p>Traveling through the Thornwood, the party encounters:</p>
+<p><strong>Encounter 1: The Thorn Guardians</strong> — 2 Briarwalkers (see Monster Appendix) patrol the forest paths. They're territorial fey, not inherently evil, and can be reasoned with (DC 15 Persuasion) to let the party pass. They warn of "the woman who speaks to the cracks."</p>
+<p><strong>Encounter 2: The Glade of Echoes</strong> — A clearing where voices from the past repeat eternally. Players hear fragments of Valdorian history, including a woman's voice saying "I only wanted to save them. I didn't know it would break." (This is Maren's voice from 300 years ago.)</p>
+<p><strong>Encounter 3: The Rift Stag</strong> — A Crowned Stag (see Monster Appendix), a fey creature corrupted by rift energy, blocks the path to Maren's cottage. It can be defeated in combat or calmed with a DC 14 Animal Handling check.</p>
+<h3>Maren's Secret</h3>
+<p>If the players complete her quest (seal the Hollow Creek rift + bring her a sample of rift crystal from the doppelganger's basement), Maren trusts them enough to reveal her secret:</p>
+<p><strong>Maren Blackwood was once Maren of House Valdris — the king's own arcane advisor. Three hundred years ago, she attempted a ritual to strengthen the Shattered Throne's warding. The ritual went wrong. The throne cracked. She fled into the Thornwood and has been alive ever since, sustained by the same rift energy she accidentally unleashed, unable to die, unable to fix what she broke.</strong></p>
+<p>She doesn't tell the whole truth yet — just that she "had a hand" in what happened to Valdoria and that the only way to truly seal the rifts is to reach the capital and deal with the throne.</p>
+<h3>Sir Aldric the Undying</h3>
+<p>On the road out of the Thornwood, the party encounters <strong>Sir Aldric the Undying</strong> — a paladin in rusted armor, alive for 300 years, cursed by the throne's destruction. He was the king's champion and was standing beside the throne when it shattered. The blast killed everyone in the throne room except him — and he has been unable to die since.</p>
+<p><strong>Aldric's Condition:</strong> He doesn't age, doesn't need to eat or sleep (though he can), and heals from any wound within minutes. He cannot be permanently killed by any means the party has access to. His mind is slowly fraying — he sometimes forgets which century it is, or calls the players by the names of his long-dead companions.</p>
+<p>Aldric offers to guide the party to the capital. He knows the land, the monsters, and the layout of the royal palace. He asks only one thing: "If you find a way to end this, end me too."</p>
+<hr />
+<h1>ACT 2: THE MARCH OF RUIN (Levels 5-7)</h1>
+<h2>Chapter 4: The Cursed Heartland</h2>
+<h3>The Journey East</h3>
+<p>The party must travel 200 miles through cursed territory to reach the capital of Valdoria. The land between Hollow Creek and the capital is transformed:</p>
+<ul>
+<li><strong>Fields of Ash</strong> — Croplands turned to gray powder that swallows footsteps</li>
+<li><strong>The Whispering Wood</strong> — Forest where the trees speak in the voices of the dead</li>
+<li><strong>The Bridge of Sorrows</strong> — A river crossing guarded by the drowned</li>
+<li><strong>The Ashen Plains</strong> — Open ground where the King's army made its last stand and still marches</li>
+</ul>
+<h3>Random Encounters (Level 5-6)</h3>
+<p>Roll 1d8 for each day of travel:</p>
+<ol>
+<li><strong>2d4 Ash Walkers</strong> (see Monster Appendix) — undead soldiers still fighting a war that ended centuries ago</li>
+<li><strong>1 Rift Crawler</strong> (see Monster Appendix) — an aberration that patrols near rift cracks</li>
+<li><strong>1d6 Thorn Guards</strong> — fey that challenge travelers with riddles before allowing passage</li>
+<li><strong>1 Wandering Colossus</strong> (see Monster Appendix) — an ancient war machine, berserk and dangerous</li>
+<li><strong>Weather event</strong> — Acid rain (1d4 acid damage per round, no save, lasts 1d4 hours)</li>
+<li><strong>Survivors</strong> — 2d4 living refugees hiding in ruins. They have information about a safe path.</li>
+<li><strong>1 Mangled Courtier</strong> (see Monster Appendix) — a undead noble that offers information in exchange for a "small favor" (always something disturbing)</li>
+<li><strong>Nothing</strong> — eerie silence. The party hears distant, beautiful music. Following it leads to a fey clearing (save vs charm).</li>
+</ol>
+<h3>The Ashen Plains — The Army of the Dead (Level 5-6)</h3>
+<p>The party must cross the Ashen Plains, where the remains of Valdoria's army still march in eternal formation. The army is led by <strong>General Kael Draith, the Mangled Commander</strong> (see Monster Appendix).</p>
+<p><strong>Approach Options:</strong><br />
+- <strong>Stealth:</strong> DC 15 group Stealth check to skirt the army. Failure means 2d4 Ash Walkers + 1 Mangled Commander pursue.<br />
+- <strong>Parley:</strong> Maren can attempt to speak with General Draith (DC 18 Persuasion with her assistance). He's lost most of his mind but still responds to military rank and honor. He might let the party pass if they swear to "finish what we could not."<br />
+- <strong>Combat:</strong> Fight through. 4d6 Ash Walkers + 1 Mangled Commander. This is a deadly encounter — the party should be incentivized to find another way.</p>
+<hr />
+<h2>Chapter 5: The Court of Ash</h2>
+<h3>The Outer Capital</h3>
+<p>The capital city of Valdoria is a shattered ruin. But in the palace district, something terrible persists — the <strong>Court of Ash</strong>, the undead remnants of Valdoria's nobility, still holding court in the ruins of the great hall.</p>
+<h3>Encounters in the Capital (Level 6-7)</h3>
+<p><strong>The Ash Duchess</strong> (see Monster Appendix) — Holds the eastern wing. She challenges the party to a "polite conversation" that is actually a deadly riddle contest. Failure means combat; success means she reveals the location of a throne fragment.</p>
+<p><strong>The Charred Council</strong> — 3 Charred Councilors (see Monster Appendix) in the senate chamber. They vote on whether the party lives or dies. The party can influence the vote through bribery (offering memories via a ritual Maren knows), persuasion, or by defeating them in combat.</p>
+<p><strong>The Chamber of Glass</strong> — A room where the rift energy has crystallized everything. The floor, walls, and ceiling are razor-sharp crystal. Moving through requires DC 14 Dexterity saves or 2d6 slashing damage per failed save. At the far end: a fragment of the Shattered Throne, pulsing with divine energy.</p>
+<h3>Throne Fragments</h3>
+<p>Throughout Acts 2 and 3, the party can collect <strong>Throne Fragments</strong> — pieces of the original Shattered Throne that still radiate divine power. There are 5 fragments total:</p>
+<ol>
+<li><strong>Fragment of Authority</strong> — Found in the Chamber of Glass (Act 2)</li>
+<li><strong>Fragment of Justice</strong> — Held by the Ash Duchess (Act 2)</li>
+<li><strong>Fragment of Mercy</strong> — Hidden in the royal crypt beneath the palace (Act 3)</li>
+<li><strong>Fragment of Vigilance</strong> — Guarded by Sir Aldric's original squire, now a Wandering Colossus (Act 2/3)</li>
+<li><strong>Fragment of Sacrifice</strong> — The King of Ash holds this one embedded in his chest (Act 3 finale)</li>
+</ol>
+<p>Each fragment grants a boon to the attuned wielder:<br />
+- <strong>Authority:</strong> +1 to all saving throws, can cast Command (DC 15) once per long rest<br />
+- <strong>Justice:</strong> +1d6 radiant damage on weapon attacks against undead, can cast Detect Evil and Good once per long rest<br />
+- <strong>Mercy:</strong> Healing spells restore +1d8 HP, can cast Cure Wounds (3rd level) once per long rest<br />
+- <strong>Vigilance:</strong> +5 to passive Perception, can't be surprised, can cast See Invisibility once per long rest<br />
+- <strong>Sacrifice:</strong> Only activates during the final encounter (see Act 3)</p>
+<hr />
+<h1>ACT 3: THE SHATTERED THRONE (Levels 8-10)</h1>
+<h2>Chapter 6: The Palace of Ash</h2>
+<h3>The Approach</h3>
+<p>The party enters the royal palace through one of three paths:</p>
+<ol>
+<li><strong>The Main Gate</strong> — Heavily guarded by 8 Ash Walkers, 2 Wandering Colossi, and 1 Charred Councilor. Direct assault.</li>
+<li><strong>The Crypts</strong> (recommended) — Underground passage through the royal tombs. Encounters with 1d6 Crypt Crawlers (see Monster Appendix) and the Fragment of Mercy. Maren knows this path.</li>
+<li><strong>The Rift Walk</strong> — Maren can channel rift energy to teleport the party past the defenses, but it costs her greatly (she ages visibly and loses 2d10 HP that won't heal until the throne is restored or destroyed).</li>
+</ol>
+<h3>The Crypts (Level 8)</h3>
+<p><strong>Room 1: The Tomb of the First Queen</strong> — A sarcophagus inscribed with protective wards. DC 18 Arcana to read them — they describe the original ritual that created the throne. Inside: the <strong>Fragment of Mercy</strong>, resting on the queen's remains.</p>
+<p><strong>Room 2: The Hall of Ancestors</strong> — 4 Crypt Crawlers emerge from the walls. They're fast, they're silent, and they grab.</p>
+<p><strong>Room 3: The Sealed Door</strong> — A door inscribed with a riddle: "I am the wound that will not close, the light that will not fade, the king who will not die." Answer: "The Throne." The door opens.</p>
+<h3>The Throne Room Approach (Level 9)</h3>
+<p><strong>Encounter: The Vanguard of Ash</strong></p>
+<p>Before reaching the throne room, the party faces the King's eternal guard:</p>
+<ul>
+<li><strong>2 Wandering Colossi</strong> (see Monster Appendix)</li>
+<li><strong>4 Ash Walkers</strong> (elite variant, see Monster Appendix)</li>
+<li><strong>General Kael Draith</strong> (if he survived Act 2, he's here; if defeated, his reformed spirit returns, stronger)</li>
+</ul>
+<p>This is a challenging encounter designed to drain resources before the final fight.</p>
+<hr />
+<h2>Chapter 7: The King of Ash</h2>
+<h3>The Throne Room</h3>
+<p>The throne room is enormous — 200 feet long, vaulted ceiling lost in shadow. The Shattered Throne sits at the far end, a once-magnificent seat of divine power now cracked down the center, held together by veins of necromantic energy.</p>
+<p><strong>The King of Ash</strong> (see Monster Appendix) sits upon the throne. He is barely recognizable as human — a skeletal figure wrapped in smoldering royal robes, the Fragment of Sacrifice embedded in his chest like a glowing wound. His eyes burn with the same violet light as the rifts.</p>
+<p><strong>Maren's Revelation:</strong> As the party enters, Maren finally confesses the full truth: She performed the ritual that cracked the throne. She was trying to strengthen it — the kingdom was under siege, and the throne's power was fading. She thought more power would save them. Instead, it shattered everything. She has lived 300 years with this guilt.</p>
+<p><strong>The King's Offer:</strong> The King of Ash speaks for the first time. His voice is dry and ancient: <em>"You come to end me. But if I die, the rifts open forever. I am the cork in the bottle. I am holding the world together with my will. Kill me, and everything pours through."</em></p>
+<p>This is the truth: The King of Ash is not just a monster. He is a man who chose to become a monster to hold the rifts closed. If he dies without the throne being restored, the rifts expand unchecked.</p>
+<h3>The Final Encounter (Level 10)</h3>
+<p><strong>The King of Ash</strong> (CR 10, see Monster Appendix)<br />
+<strong>With Lair Actions</strong></p>
+<p><strong>The Fight:</strong><br />
+- Phase 1 (100%-50% HP): The King fights from the throne, using lair actions and legendary actions. He's powerful but not trying to kill the party — he's testing them.<br />
+- Phase 2 (50%-25% HP): The King rises from the throne. The room destabilizes. Rift cracks appear on the walls. The Fragment of Sacrifice in his chest pulses.<br />
+- Phase 3 (25%-0 HP): The King's form stabilizes. He speaks: <em>"Finish it. Restore it. Or let it end. But choose."</em> At this point, combat stops. The players must choose.</p>
+<h3>The Choice</h3>
+<p><strong>Option A: Restore the Throne</strong><br />
+- Maren performs the restoration ritual (reversing what she did 300 years ago)<br />
+- The fragments the party collected reform the throne<br />
+- The King of Ash is released — he dies finally, at peace<br />
+- The rifts seal permanently<br />
+- Valdoria begins to heal, but slowly — the land will take generations to recover<br />
+- Sir Aldric's curse is broken. He can finally die. He thanks the party and crumbles to dust.</p>
+<p><strong>Option B: Destroy the Throne</strong><br />
+- The party shatters the remaining fragments<br />
+- The King of Ash screams as the rifts tear open wider<br />
+- The party must fight a <strong>Rift Colossus</strong> (CR 12, see Monster Appendix) that emerges from the largest rift<br />
+- If they win, the rifts destabilize and eventually close on their own — but not before months of horror pour through<br />
+- Valdoria is devastated but the land is finally free of the throne's influence<br />
+- Sir Aldric survives — still cursed, still unable to die. He chooses to become the new guardian, standing watch over the sealed rifts for eternity.</p>
+<p><strong>Option C: Leave the Throne Shattered</strong><br />
+- The party walks away<br />
+- The King of Ash continues holding the rifts<br />
+- The curse persists — the land remains cursed, the undead remain<br />
+- Sir Aldric is devastated but accepts it<br />
+- The campaign ends bittersweet — the world survives, but nothing is resolved</p>
+<hr />
+<h1>MONSTER APPENDIX</h1>
+<h2>UNDEAD</h2>
+<hr />
+<h3>Ash Walker</h3>
+<p><em>Medium Undead, Lawful Evil</em></p>
+<p><strong>Armor Class</strong> 13 (rusted chain mail)<br />
+<strong>Hit Points</strong> 52 (7d8 + 21)<br />
+<strong>Speed</strong> 30 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>15 (+2)</td>
+<td>12 (+1)</td>
+<td>16 (+3)</td>
+<td>6 (-2)</td>
+<td>10 (+0)</td>
+<td>5 (-3)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Con +6, Wis +3<br />
+<strong>Skills</strong> Perception +3, Stealth +4<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks<br />
+<strong>Damage Immunities</strong> poison<br />
+<strong>Condition Immunities</strong> charmed, exhausted, frightened, paralyzed, poisoned<br />
+<strong>Senses</strong> darkvision 60 ft., passive Perception 13<br />
+<strong>Languages</strong> understands Common but can't speak<br />
+<strong>Challenge</strong> 3 (700 XP)</p>
+<p><strong>Ash Form.</strong> When the Ash Walker drops to 0 HP, it disintegr into a cloud of ash. All creatures within 10 feet must make a DC 14 Constitution saving throw or be blinded until the end of their next turn.</p>
+<p><strong>Eternal March.</strong> The Ash Walker has advantage on saving throws against being turned. If turned, it resumes hostile actions after 1 round instead of the normal duration.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Rusted Longsword.</strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) slashing damage plus 3 (1d6) necrotic damage.</p>
+<p><strong>Shield Bash.</strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d4 + 3) bludgeoning damage, and the target must succeed on a DC 13 Strength saving throw or be knocked prone.</p>
+<p><strong>Volley of Ash (Recharge 5-6).</strong> The Ash Walker releases a burst of ash in a 15-foot cone. Each creature in that area must make a DC 14 Constitution saving throw, taking 14 (4d6) necrotic damage on a failed save, or half as much on a successful one.</p>
+<hr />
+<h3>Ash Walker (Elite Variant)</h3>
+<p><em>Medium Undead, Lawful Evil</em></p>
+<p><strong>Armor Class</strong> 16 (breastplate)<br />
+<strong>Hit Points</strong> 75 (10d8 + 30)<br />
+<strong>Speed</strong> 30 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17 (+3)</td>
+<td>13 (+1)</td>
+<td>17 (+3)</td>
+<td>8 (-1)</td>
+<td>12 (+1)</td>
+<td>7 (-2)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Con +7, Wis +4<br />
+<strong>Skills</strong> Intimidation +2, Perception +4, Stealth +4<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks<br />
+<strong>Damage Immunities</strong> poison<br />
+<strong>Condition Immunities</strong> charmed, exhausted, frightened, paralyzed, poisoned<br />
+<strong>Senses</strong> darkvision 60 ft., passive Perception 14<br />
+<strong>Languages</strong> Common (can speak in hoarse whispers)<br />
+<strong>Challenge</strong> 5 (1,800 XP)</p>
+<p><strong>Ash Form.</strong> Same as Ash Walker.</p>
+<p><strong>Eternal March.</strong> Same as Ash Walker.</p>
+<p><strong>Rally the Dead.</strong> When the Elite Ash Walker is within 60 feet of other undead, all undead within 30 feet of it have advantage on attack rolls.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Two-Handed Rusted Greatsword.</strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 10 (2d6 + 3) slashing damage plus 5 (1d10) necrotic damage.</p>
+<p><strong>Ash Cloud (Recharge 5-6).</strong> The Elite Ash Walker releases a 20-foot radius cloud of ash centered on itself. The area is heavily obscured for 1 minute. Undead within the cloud have advantage on attack rolls. Non-undead creatures within the cloud at the start of their turn take 7 (2d6) necrotic damage.</p>
+<hr />
+<h3>Mangled Courtier</h3>
+<p><em>Medium Undead, Chaotic Evil</em></p>
+<p><strong>Armor Class</strong> 12 (tattered finery)<br />
+<strong>Hit Points</strong> 45 (6d8 + 18)<br />
+<strong>Speed</strong> 30 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 (+0)</td>
+<td>14 (+2)</td>
+<td>16 (+3)</td>
+<td>14 (+2)</td>
+<td>12 (+1)</td>
+<td>18 (+4)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Cha +7, Wis +4<br />
+<strong>Skills</strong> Deception +7, Insight +4, Persuasion +7, Stealth +5<br />
+<strong>Damage Resistances</strong> necrotic<br />
+<strong>Damage Immunities</strong> poison<br />
+<strong>Condition Immunities</strong> charmed, frightened, poisoned<br />
+<strong>Senses</strong> darkvision 60 ft., passive Perception 11<br />
+<strong>Languages</strong> Common, Elvish<br />
+<strong>Challenge</strong> 4 (1,100 XP)</p>
+<p><strong>False Hospitality.</strong> The Mangled Courtier can take the Disengage action as a bonus action. When it does, it can move through other creatures' spaces without provoking opportunity attacks.</p>
+<p><strong>Undying Etiquette.</strong> The Mangled Courtier has advantage on Charisma checks against creatures that haven't seen it attack.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Rapier of Ash.</strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d8 + 4) piercing damage plus 4 (1d8) necrotic damage.</p>
+<p><strong>Poisoned Whisper (Recharge 5-6).</strong> The Mangled Courtier whispers a terrible secret to one creature within 30 feet. The target must make a DC 15 Wisdom saving throw or take 18 (4d8) psychic damage and be frightened of the Courtier for 1 minute. On a successful save, the target takes half damage and isn't frightened.</p>
+<p><strong>The Small Favor (Recharge 6).</strong> The Courtier offers a "small favor" to one creature within 30 feet that can hear and understand it. The target must make a DC 15 Charisma saving throw. On a failed save, the target is charmed by the Courtier for 24 hours and must perform one task the Courtier requests. The task is always something the target would normally be reluctant to do (but not obviously harmful — it might be "deliver this letter to the palace guard" or "tell no one you saw me"). The charm ends if the Courtier or its allies harm the target.</p>
+<hr />
+<h3>Mangled Commander (General Kael Draith)</h3>
+<p><em>Medium Undead, Lawful Evil</em></p>
+<p><strong>Armor Class</strong> 17 (half plate + shield)<br />
+<strong>Hit Points</strong> 112 (15d8 + 45)<br />
+<strong>Speed</strong> 30 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>18 (+4)</td>
+<td>13 (+1)</td>
+<td>17 (+3)</td>
+<td>12 (+1)</td>
+<td>14 (+2)</td>
+<td>15 (+2)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Str +8, Con +7, Wis +6<br />
+<strong>Skills</strong> Athletics +8, Intimidation +6, Perception +6, Tactics +5<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks<br />
+<strong>Damage Immunities</strong> poison<br />
+<strong>Condition Immunities</strong> charmed, exhausted, frightened, paralyzed, poisoned<br />
+<strong>Senses</strong> darkvision 60 ft., passive Perception 16<br />
+<strong>Languages</strong> Common, Elvish<br />
+<strong>Challenge</strong> 8 (3,900 XP)</p>
+<p><strong>Tactical Mind.</strong> General Draith has advantage on initiative rolls. He can take the Help action as a bonus action, directing undead allies to attack specific targets.</p>
+<p><strong>Undying Command.</strong> When General Draith takes the Help action, the ally he helps gains a +1d4 to their attack roll (in addition to the normal advantage from Help).</p>
+<p><strong>Actions</strong></p>
+<p><strong>Longsword of the Fallen King.</strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d8 + 4) slashing damage plus 5 (1d10) necrotic damage, or 13 (2d10 + 4) slashing damage plus 5 (1d10) necrotic damage when used with two hands.</p>
+<p><strong>Shield Bash.</strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (1d10 + 4) bludgeoning damage, and the target must succeed on a DC 16 Strength saving throw or be knocked prone.</p>
+<p><strong>Command the Fallen (Recharge 4-6).</strong> General Draith issues a command to all undead within 60 feet. Each undead creature that can hear him can use its reaction to make one weapon attack against a target of Draith's choice.</p>
+<p><strong>Reactions</strong></p>
+<p><strong>Parry.</strong> General Draith adds 3 to his AC against one melee attack that would hit him. He must see the attacker and be wielding a melee weapon.</p>
+<hr />
+<h3>Ash Duchess (Valdris's Widow)</h3>
+<p><em>Medium Undead, Neutral Evil</em></p>
+<p><strong>Armor Class</strong> 15 (magical finery)<br />
+<strong>Hit Points</strong> 95 (10d8 + 50)<br />
+<strong>Speed</strong> 30 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 (+0)</td>
+<td>16 (+3)</td>
+<td>18 (+4)</td>
+<td>17 (+3)</td>
+<td>14 (+2)</td>
+<td>20 (+5)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Dex +7, Int +7, Wis +6, Cha +9<br />
+<strong>Skills</strong> Arcana +7, Deception +9, Insight +6, Persuasion +9<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks<br />
+<strong>Damage Immunities</strong> necrotic, poison<br />
+<strong>Condition Immunities</strong> charmed, exhausted, frightened, paralyzed, poisoned<br />
+<strong>Senses</strong> darkvision 120 ft., passive Perception 12<br />
+<strong>Languages</strong> Common, Elvish, Infernal<br />
+<strong>Challenge</strong> 9 (5,000 XP)</p>
+<p><strong>Regal Presence.</strong> When the Ash Duchess enters a room, all creatures within 60 feet that can see her must succeed on a DC 17 Wisdom saving throw or be unable to take hostile actions against her until the start of their next turn. Creatures that succeed are immune for 24 hours.</p>
+<p><strong>Fragment of Justice.</strong> The Ash Duchess carries the Fragment of Justice. While she holds it, she has advantage on all saving throws and her weapon attacks deal an additional 1d6 radiant damage to undead.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Burning Touch.</strong> <em>Melee Spell Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 15 (2d10 + 5) fire damage plus 10 (3d6) necrotic damage.</p>
+<p><strong>Withering Gaze (Recharge 5-6).</strong> The Ash Duchess fixes her gaze on one creature within 60 feet. The target must make a DC 17 Constitution saving throw, taking 27 (6d8) necrotic damage on a failed save, or half as much on a successful one. If the target fails by 5 or more, it also ages 1d10 years (no mechanical effect, but visible).</p>
+<p><strong>Duchess's Decree.</strong> The Ash Duchess speaks a command word. One creature of her choice within 60 feet must make a DC 17 Charisma saving throw. On a failed save, the creature is stunned until the end of the Duchess's next turn. Creatures that worship or serve the Duchess have disadvantage on this save.</p>
+<p><strong>Legendary Actions (3/turn)</strong></p>
+<p><strong>Move.</strong> The Duchess moves up to 30 feet without provoking opportunity attacks.</p>
+<p><strong>Ash Step.</strong> The Duchess teleports to an unoccupied space she can see within 30 feet.</p>
+<p><strong>Wither (Costs 2 Actions).</strong> One creature within 30 feet must make a DC 17 Constitution saving throw, taking 13 (3d8) necrotic damage on a failed save.</p>
+<hr />
+<h2>ABERRATIONS</h2>
+<hr />
+<h3>Shattered Doppelganger</h3>
+<p><em>Medium Aberration, Chaotic Evil</em></p>
+<p><strong>Armor Class</strong> 14 (natural armor)<br />
+<strong>Hit Points</strong> 65 (10d8 + 20)<br />
+<strong>Speed</strong> 30 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12 (+1)</td>
+<td>16 (+3)</td>
+<td>14 (+2)</td>
+<td>16 (+3)</td>
+<td>12 (+1)</td>
+<td>18 (+4)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Dex +6, Cha +7<br />
+<strong>Skills</strong> Deception +7, Insight +5, Stealth +6<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical weapons<br />
+<strong>Condition Immunities</strong> charmed<br />
+<strong>Senses</strong> darkvision 60 ft., passive Perception 11<br />
+<strong>Languages</strong> Common, telepathy 60 ft.<br />
+<strong>Challenge</strong> 3 (700 XP)</p>
+<p><strong>Face of the Fallen.</strong> As a bonus action, the Shattered Doppelganger can transform into any Medium humanoid it has seen, or back into its true form. While transformed, it has advantage on Deception checks made to pass as that creature. It reverts to its true form when it drops to 0 HP.</p>
+<p><strong>Shattered Mind.</strong> When a creature tries to read the Doppelganger's mind or target it with a divination spell, the creature must succeed on a DC 14 Wisdom saving throw or take 7 (2d6) psychic damage and the attempt fails.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Multiattack.</strong> The Shattered Doppelganger makes two attacks with its Shattered Grasp.</p>
+<p><strong>Shattered Grasp.</strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d8 + 4) force damage, and the target must succeed on a DC 14 Strength saving throw or be grappled (escape DC 14).</p>
+<p><strong>Rip Reality (Recharge 5-6).</strong> The Shattered Doppelganger tears at the fabric of reality in a 15-foot cone. Each creature in the area must make a DC 14 Dexterity saving throw, taking 16 (3d10) force damage on a failed save, or half as much on a successful one. The area becomes difficult terrain (cracked reality) for 1 minute.</p>
+<hr />
+<h3>Rift Crawler</h3>
+<p><em>Large Aberration, Unaligned</em></p>
+<p><strong>Armor Class</strong> 15 (natural armor)<br />
+<strong>Hit Points</strong> 84 (8d10 + 40)<br />
+<strong>Speed</strong> 40 ft., climb 40 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>18 (+4)</td>
+<td>14 (+2)</td>
+<td>18 (+4)</td>
+<td>4 (-3)</td>
+<td>12 (+1)</td>
+<td>6 (-2)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Str +8, Con +8<br />
+<strong>Skills</strong> Perception +5, Stealth +6<br />
+<strong>Damage Immunities</strong> psychic<br />
+<strong>Condition Immunities</strong> charmed, frightened<br />
+<strong>Senses</strong> blindsight 60 ft., tremorsense 30 ft., passive Perception 15<br />
+<strong>Languages</strong> None<br />
+<strong>Challenge</strong> 5 (1,800 XP)</p>
+<p><strong>Rift Sense.</strong> The Rift Crawler can detect the location of any rift crack within 1 mile. It is always aware of the direction and distance to the nearest rift.</p>
+<p><strong>Unstable Form.</strong> When the Rift Crawler takes more than 20 damage from a single attack, it erupts in psychic energy. Each creature within 10 feet must make a DC 16 Wisdom saving throw or be confused (as the confusion spell) for 1 minute.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Multiattack.</strong> The Rift Crawler makes three attacks: two with its claws and one with its tentacle.</p>
+<p><strong>Claw.</strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d6 + 4) slashing damage plus 5 (1d10) psychic damage.</p>
+<p><strong>Tentacle.</strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 15 ft., one target. <em>Hit:</em> 9 (1d10 + 4) bludgeoning damage, and the target is grappled (escape DC 16). Until this grapple ends, the target is restrained.</p>
+<p><strong>Rift Pulse (Recharge 6).</strong> The Rift Crawler releases a wave of psychic energy. Each creature within 30 feet must make a DC 16 Intelligence saving throw. On a failed save, a creature takes 21 (6d6) psychic damage and its mind is fragmented for 1 round (it can't take actions, moves in a random direction, and can't take reactions). On a successful save, a creature takes half damage and isn't fragmented.</p>
+<hr />
+<h3>Rift Wisp</h3>
+<p><em>Small Aberration, Chaotic Neutral</em></p>
+<p><strong>Armor Class</strong> 13<br />
+<strong>Hit Points</strong> 18 (4d6 + 4)<br />
+<strong>Speed</strong> 0 ft., fly 40 ft. (hover)</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4 (-3)</td>
+<td>16 (+3)</td>
+<td>12 (+1)</td>
+<td>6 (-2)</td>
+<td>10 (+0)</td>
+<td>14 (+2)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical weapons<br />
+<strong>Damage Immunities</strong> psychic<br />
+<strong>Condition Immunities</strong> grappled, paralyzed, restrained, prone<br />
+<strong>Senses</strong> darkvision 60 ft., passive Perception 10<br />
+<strong>Languages</strong> None<br />
+<strong>Challenge</strong> 1/2 (100 XP)</p>
+<p><strong>Rift Tether.</strong> The Rift Wisp must remain within 60 feet of a rift crack or it takes 5 psychic damage at the start of each turn. It dies if reduced to 0 HP by this damage.</p>
+<p><strong>Incorporeal Movement.</strong> The Rift Wisp can move through other creatures and objects as if they were difficult terrain. It takes 1d10 force damage if it ends its turn inside an object.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Psychic Zap.</strong> <em>Ranged Spell Attack:</em> +4 to hit, range 30 ft., one target. <em>Hit:</em> 8 (2d6 + 2) psychic damage.</p>
+<p><strong>Rift Blink (Recharge 4-6).</strong> The Rift Wisp teleports to an unoccupied space within 30 feet. Each creature within 5 feet of its new location must succeed on a DC 12 Wisdom saving throw or take 5 (1d10) psychic damage.</p>
+<hr />
+<h3>Crypt Crawler</h3>
+<p><em>Medium Aberration, Neutral Evil</em></p>
+<p><strong>Armor Class</strong> 14 (natural armor)<br />
+<strong>Hit Points</strong> 67 (9d8 + 27)<br />
+<strong>Speed</strong> 30 ft., climb 30 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16 (+3)</td>
+<td>14 (+2)</td>
+<td>16 (+3)</td>
+<td>5 (-3)</td>
+<td>14 (+2)</td>
+<td>6 (-2)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Dex +5, Con +6<br />
+<strong>Skills</strong> Stealth +5<br />
+<strong>Damage Immunities</strong> psychic<br />
+<strong>Condition Immunities</strong> charmed, frightened<br />
+<strong>Senses</strong> blindsight 30 ft., darkvision 60 ft., passive Perception 12<br />
+<strong>Languages</strong> None<br />
+<strong>Challenge</strong> 4 (1,100 XP)</p>
+<p><strong>Ambush Predator.</strong> The Crypt Crawler has advantage on attack rolls against any creature that hasn't taken a turn in combat yet.</p>
+<p><strong>Silent Hunter.</strong> The Crypt Crawler has advantage on Stealth checks made to hide in dim light or darkness.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Multiattack.</strong> The Crypt Crawler makes two attacks with its claws and one with its tongue.</p>
+<p><strong>Claw.</strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d10 + 3) slashing damage.</p>
+<p><strong>Grasping Tongue.</strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 15 ft., one target. <em>Hit:</em> 5 (1d4 + 3) bludgeoning damage, and the target is grappled (escape DC 14). If the target is Medium or smaller, the Crypt Crawler can pull it 10 feet toward itself.</p>
+<p><strong>Devour Mind (1/Day).</strong> The Crypt Crawler targets one grappled creature within 5 feet. The target must make a DC 14 Intelligence saving throw, taking 22 (4d10) psychic damage on a failed save, and the Crypt Crawler heals for half the damage dealt. On a successful save, the target takes half damage and isn't devoured.</p>
+<hr />
+<h2>FEY</h2>
+<hr />
+<h3>Briarwalker</h3>
+<p><em>Large Fey, Unaligned</em></p>
+<p><strong>Armor Class</strong> 15 (natural armor)<br />
+<strong>Hit Points</strong> 76 (8d10 + 32)<br />
+<strong>Speed</strong> 30 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16 (+3)</td>
+<td>10 (+0)</td>
+<td>18 (+4)</td>
+<td>12 (+1)</td>
+<td>14 (+2)</td>
+<td>10 (+0)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Con +7, Wis +5<br />
+<strong>Skills</strong> Nature +4, Perception +5, Survival +5<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing (from nonmagical non-iron weapons)<br />
+<strong>Damage Vulnerabilities</strong> fire<br />
+<strong>Condition Immunities</strong> charmed (by non-fey), frightened<br />
+<strong>Senses</strong> darkvision 60 ft., passive Perception 15<br />
+<strong>Languages</strong> Sylvan, Common<br />
+<strong>Challenge</strong> 5 (1,800 XP)</p>
+<p><strong>Thornwall Aura.</strong> Non-fey creatures that start their turn within 10 feet of the Briarwalker take 3 (1d6) piercing damage from thorny vines that grow around them. A creature that takes this damage has its speed reduced by 10 feet until the start of its next turn.</p>
+<p><strong>Forest Step.</strong> The Briarwalker can take the Disengage action as a bonus action. When it does, it can move through difficult terrain (plants, vines, undergrowth) without penalty.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Thorned Slam.</strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 10 ft., one target. <em>Hit:</em> 14 (2d8 + 3) bludgeoning damage plus 4 (1d8) piercing damage.</p>
+<p><strong>Entangling Vines (Recharge 5-6).</strong> The Briarwalker causes vines to erupt in a 20-foot radius centered on a point it can see within 60 feet. The area becomes difficult terrain. Each creature in the area must make a DC 15 Strength saving throw or be restrained by vines. A creature can use its action to make a DC 15 Strength check, freeing itself or another creature within reach. The vines wither after 1 minute.</p>
+<hr />
+<h3>Crowned Stag (Rift-Corrupted)</h3>
+<p><em>Large Fey, Chaotic Neutral</em></p>
+<p><strong>Armor Class</strong> 14 (natural armor)<br />
+<strong>Hit Points</strong> 90 (12d10 + 24)<br />
+<strong>Speed</strong> 50 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>18 (+4)</td>
+<td>14 (+2)</td>
+<td>15 (+2)</td>
+<td>10 (+0)</td>
+<td>16 (+3)</td>
+<td>14 (+2)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Str +7, Wis +6<br />
+<strong>Skills</strong> Perception +6, Stealth +5<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks<br />
+<strong>Damage Immunities</strong> psychic<br />
+<strong>Condition Immunities</strong> charmed, frightened<br />
+<strong>Senses</strong> darkvision 120 ft., passive Perception 16<br />
+<strong>Languages</strong> Sylvan (understands Common but can't speak)<br />
+<strong>Challenge</strong> 6 (2,300 XP)</p>
+<p><strong>Rift Antlers.</strong> The Crowned Stag's antlers crackle with rift energy. When a creature hits the Stag with a melee attack while within 5 feet, the creature takes 4 (1d8) psychic damage.</p>
+<p><strong>Majestic Presence.</strong> When the Crowned Stag enters combat, each creature within 30 feet that can see it must succeed on a DC 14 Wisdom saving throw or be frightened for 1 minute. A frightened creature can repeat the save at the end of each of its turns.</p>
+<p><strong>Charge.</strong> If the Crowned Stag moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 9 (2d8) bludgeoning damage. If the target is a creature, it must succeed on a DC 15 Strength saving throw or be knocked prone.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Ram.</strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d6 + 4) bludgeoning damage.</p>
+<p><strong>Hooves.</strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one prone target. <em>Hit:</em> 14 (2d10 + 4) bludgeoning damage.</p>
+<p><strong>Rift Stomp (Recharge 5-6).</strong> The Crowned Stag slams its hooves, sending a shockwave of rift energy in a 30-foot cone. Each creature in the area must make a DC 14 Dexterity saving throw, taking 23 (6d6 + 2) force damage on a failed save, or half as much on a successful one. The ground in the area becomes difficult terrain (cracked earth).</p>
+<hr />
+<h3>Charred Councilor</h3>
+<p><em>Medium Undead (Fey-touched), Lawful Evil</em></p>
+<p><strong>Armor Class</strong> 13 (charred robes)<br />
+<strong>Hit Points</strong> 58 (9d8 + 18)<br />
+<strong>Speed</strong> 30 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8 (-1)</td>
+<td>14 (+2)</td>
+<td>14 (+2)</td>
+<td>18 (+4)</td>
+<td>13 (+1)</td>
+<td>16 (+3)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Int +7, Wis +4, Cha +6<br />
+<strong>Skills</strong> Arcana +7, History +7, Persuasion +6<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks<br />
+<strong>Damage Immunities</strong> fire, necrotic<br />
+<strong>Condition Immunities</strong> charmed, exhausted, frightened<br />
+<strong>Senses</strong> darkvision 60 ft., passive Perception 11<br />
+<strong>Languages</strong> Common, Infernal, Sylvan<br />
+<strong>Challenge</strong> 5 (1,800 XP)</p>
+<p><strong>Deliberative Immunity.</strong> When two or more Charred Councilors are within 30 feet of each other, they each have advantage on saving throws against being turned.</p>
+<p><strong>Vote of Condemnation.</strong> When three Charred Councilors are present, they can vote as a legendary action to condemn one creature. The target must make a DC 15 Charisma saving throw or be stunned until the end of its next turn. This requires all three Councilors to use their reaction.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Charred Touch.</strong> <em>Melee Spell Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 10 (2d6 + 3) fire damage plus 5 (1d10) necrotic damage.</p>
+<p><strong>Counsel of Despair (Recharge 4-6).</strong> The Charred Councilor speaks a terrible verdict. One creature within 30 feet that can hear must make a DC 15 Wisdom saving throw. On a failed save, the creature is affected as if by the spell <em>Bane</em> for 1 minute and takes 9 (2d8) psychic damage. On a successful save, the creature takes half damage and isn't affected by Bane.</p>
+<p><strong>Reactions</strong></p>
+<p><strong>Objection.</strong> When a creature within 30 feet casts a spell, the Charred Councilor can use its reaction to force the creature to make a DC 15 Intelligence saving throw. On a failed save, the spell has no effect and the casting is wasted.</p>
+<hr />
+<h2>CONSTRUCTS</h2>
+<hr />
+<h3>Wandering Colossus</h3>
+<p><em>Huge Construct, Unaligned</em></p>
+<p><strong>Armor Class</strong> 18 (iron plates)<br />
+<strong>Hit Points</strong> 161 (14d12 + 70)<br />
+<strong>Speed</strong> 30 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>22 (+6)</td>
+<td>8 (-1)</td>
+<td>21 (+5)</td>
+<td>3 (-4)</td>
+<td>10 (+0)</td>
+<td>1 (-5)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Str +11, Con +10<br />
+<strong>Damage Immunities</strong> poison, psychic<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks<br />
+<strong>Condition Immunities</strong> charmed, exhausted, frightened, paralyzed, petrified, poisoned<br />
+<strong>Senses</strong> blindsight 30 ft., passive Perception 10<br />
+<strong>Languages</strong> None<br />
+<strong>Challenge</strong> 8 (3,900 XP)</p>
+<p><strong>Berserk Protocol.</strong> When the Wandering Colossus drops below half HP (80 HP), it enters berserk mode. It has advantage on attack rolls and makes one additional attack with its Slam, but it attacks the nearest creature each round, regardless of allegiance. It remains berserk until destroyed or repaired.</p>
+<p><strong>Siege Monster.</strong> The Colossus deals double damage to objects and structures.</p>
+<p><strong>Trampling Charge.</strong> If the Colossus moves at least 20 feet straight toward a creature and then hits it with a Slam attack on the same turn, the target must succeed on a DC 19 Strength saving throw or be knocked prone. If the target is prone, the Colossus can make one Stomp attack against it as a bonus action.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Slam.</strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 10 ft., one target. <em>Hit:</em> 23 (3d10 + 7) bludgeoning damage.</p>
+<p><strong>Stomp.</strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 5 ft., one prone target. <em>Hit:</em> 30 (4d10 + 7) bludgeoning damage.</p>
+<p><strong>Steam Vent (Recharge 6).</strong> The Colossus releases a 30-foot cone of scorching steam. Each creature in the area must make a DC 18 Constitution saving throw, taking 28 (8d6) fire damage on a failed save, or half as much on a successful one. The area becomes heavily obscured by steam for 1 round.</p>
+<hr />
+<h3>Forgelorn Sentinel</h3>
+<p><em>Medium Construct, Unaligned</em></p>
+<p><strong>Armor Class</strong> 16 (chain mail forged into body)<br />
+<strong>Hit Points</strong> 52 (7d8 + 21)<br />
+<strong>Speed</strong> 25 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16 (+3)</td>
+<td>10 (+0)</td>
+<td>16 (+3)</td>
+<td>1 (-5)</td>
+<td>10 (+0)</td>
+<td>1 (-5)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage Immunities</strong> poison, psychic<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks<br />
+<strong>Condition Immunities</strong> charmed, exhausted, frightened, paralyzed, petrified, poisoned<br />
+<strong>Senses</strong> darkvision 60 ft., passive Perception 10<br />
+<strong>Languages</strong> None<br />
+<strong>Challenge</strong> 3 (700 XP)</p>
+<p><strong>Guard Protocol.</strong> The Forgelorn Sentinel attacks any creature that comes within 30 feet of the area it was assigned to guard. It does not pursue beyond 120 feet from its post.</p>
+<p><strong>Immutable Form.</strong> The Sentinel is immune to any spell or effect that would alter its form.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Greatsword.</strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 10 (2d6 + 3) slashing damage.</p>
+<p><strong>Shield Bash.</strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) bludgeoning damage, and the target must succeed on a DC 14 Strength saving throw or be knocked prone.</p>
+<p><strong>Alchemical Flash (Recharge 5-6).</strong> The Sentinel releases a burst of alchemical light from its chest plate. Each creature within 15 feet must make a DC 13 Constitution saving throw or be blinded until the end of its next turn.</p>
+<hr />
+<h3>Rust Herald</h3>
+<p><em>Small Construct, Chaotic Neutral</em></p>
+<p><strong>Armor Class</strong> 12 (rusted plates)<br />
+<strong>Hit Points</strong> 31 (7d6 + 7)<br />
+<strong>Speed</strong> 20 ft., fly 30 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8 (-1)</td>
+<td>14 (+2)</td>
+<td>12 (+1)</td>
+<td>10 (+0)</td>
+<td>10 (+0)</td>
+<td>6 (-2)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage Immunities</strong> poison, psychic<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks<br />
+<strong>Condition Immunities</strong> charmed, exhausted, frightened, paralyzed, poisoned<br />
+<strong>Senses</strong> darkvision 60 ft., passive Perception 10<br />
+<strong>Languages</strong> None<br />
+<strong>Challenge</strong> 2 (450 XP)</p>
+<p><strong>Rust Aura.</strong> Nonmagical metal objects within 10 feet of the Rust Herald age and corrode rapidly. Any creature wielding a metal weapon within range takes 3 (1d6) acid damage at the start of its turn. Metal armor within range loses 1 point of AC per round (minimum AC 10). This effect ends when the Rust Herald is destroyed or the affected creature leaves the aura.</p>
+<p><strong>Scrap Burst.</strong> When the Rust Herald is destroyed, it explodes in a shower of rusted metal. Each creature within 10 feet must make a DC 12 Dexterity saving throw, taking 7 (2d6) piercing damage on a failed save.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Rusted Blade.</strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d8 + 2) piercing damage plus 3 (1d6) acid damage.</p>
+<p><strong>Scrap Projectile.</strong> <em>Ranged Weapon Attack:</em> +4 to hit, range 20/60 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage plus 2 (1d4) acid damage.</p>
+<hr />
+<h2>BEASTS (Corrupted)</h2>
+<hr />
+<h3>Blight Wolf</h3>
+<p><em>Medium Beast, Neutral Evil</em></p>
+<p><strong>Armor Class</strong> 13 (natural armor)<br />
+<strong>Hit Points</strong> 37 (5d8 + 15)<br />
+<strong>Speed</strong> 40 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>14 (+2)</td>
+<td>15 (+2)</td>
+<td>16 (+3)</td>
+<td>4 (-3)</td>
+<td>12 (+1)</td>
+<td>6 (-2)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Skills</strong> Perception +3, Stealth +4<br />
+<strong>Senses</strong> darkvision 60 ft., passive Perception 13<br />
+<strong>Languages</strong> None<br />
+<strong>Challenge</strong> 2 (450 XP)</p>
+<p><strong>Pack Tactics.</strong> The Blight Wolf has advantage on attack rolls against a creature if at least one of the wolf's allies is within 5 feet of the creature and isn't incapacitated.</p>
+<p><strong>Blight Bite.</strong> The Blight Wolf's bite attack deals an additional 4 (1d8) poison damage. Creatures bitten must succeed on a DC 13 Constitution saving throw or be poisoned for 1 minute. A poisoned creature can repeat the save at the end of each of its turns.</p>
+<p><strong>Keen Hearing and Smell.</strong> The Blight Wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Bite.</strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage plus 4 (1d8) poison damage.</p>
+<p><strong>Howl of the Blight (Recharge 6).</strong> The Blight Wolf releases a howl that carries the curse of the corrupted land. Each non-undead, non-construct creature within 30 feet that can hear it must succeed on a DC 13 Wisdom saving throw or become frightened for 1 minute. A frightened creature can repeat the save at the end of each of its turns.</p>
+<hr />
+<h3>Ash Vulture</h3>
+<p><em>Small Beast, Neutral Evil</em></p>
+<p><strong>Armor Class</strong> 12<br />
+<strong>Hit Points</strong> 13 (3d6 + 3)<br />
+<strong>Speed</strong> 10 ft., fly 50 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6 (-2)</td>
+<td>14 (+2)</td>
+<td>12 (+1)</td>
+<td>3 (-4)</td>
+<td>12 (+1)</td>
+<td>6 (-2)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Skills</strong> Perception +3<br />
+<strong>Senses</strong> darkvision 60 ft., passive Perception 13<br />
+<strong>Languages</strong> None<br />
+<strong>Challenge</strong> 1/4 (50 XP)</p>
+<p><strong>Scavenger's Eye.</strong> The Ash Vulture has advantage on Wisdom (Perception) checks to locate dead or dying creatures within 1 mile.</p>
+<p><strong>Flock.</strong> For every 3 Ash Vultures that attack the same target, one gains advantage on its attack roll.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Beak.</strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d4 + 2) piercing damage plus 2 (1d4) necrotic damage.</p>
+<p><strong>Ash Plume (Recharge 5-6).</strong> The Ash Vulture releases a cloud of ash from its wings in a 10-foot radius. Each creature in the area must succeed on a DC 11 Constitution saving throw or be blinded until the end of its next turn.</p>
+<hr />
+<h3>Void Hound</h3>
+<p><em>Medium Beast, Chaotic Evil</em></p>
+<p><strong>Armor Class</strong> 14 (natural armor)<br />
+<strong>Hit Points</strong> 44 (7d8 + 14)<br />
+<strong>Speed</strong> 40 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16 (+3)</td>
+<td>14 (+2)</td>
+<td>14 (+2)</td>
+<td>6 (-2)</td>
+<td>12 (+1)</td>
+<td>8 (-1)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Skills</strong> Perception +4, Stealth +4, Survival +4<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks<br />
+<strong>Damage Immunities</strong> psychic<br />
+<strong>Condition Immunities</strong> charmed, frightened<br />
+<strong>Senses</strong> darkvision 120 ft., passive Perception 14<br />
+<strong>Languages</strong> None<br />
+<strong>Challenge</strong> 3 (700 XP)</p>
+<p><strong>Phase Step.</strong> The Void Hound can move through other creatures and objects as if they were difficult terrain. It takes 1d10 force damage if it ends its turn inside an object.</p>
+<p><strong>Rift Scent.</strong> The Void Hound can detect the location of any creature using invisibility or illusion magic within 60 feet.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Bite.</strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d10 + 3) piercing damage plus 3 (1d6) force damage.</p>
+<p><strong>Phase Attack (Recharge 4-6).</strong> The Void Hound phases through a creature within 30 feet, appearing on the other side. The target must make a DC 13 Dexterity saving throw, taking 14 (4d6) force damage on a failed save, or half as much on a successful one. The Void Hound must end its movement in an unoccupied space.</p>
+<hr />
+<h3>Thorned Crawler</h3>
+<p><em>Large Beast, Unaligned</em></p>
+<p><strong>Armor Class</strong> 15 (natural armor — thick bark and thorns)<br />
+<strong>Hit Points</strong> 68 (8d10 + 24)<br />
+<strong>Speed</strong> 30 ft., climb 20 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16 (+3)</td>
+<td>10 (+0)</td>
+<td>16 (+3)</td>
+<td>3 (-4)</td>
+<td>12 (+1)</td>
+<td>5 (-3)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Skills</strong> Stealth +3<br />
+<strong>Damage Resistances</strong> piercing (thorns reflect 3 piercing damage to melee attackers)<br />
+<strong>Condition Immunities</strong> frightened<br />
+<strong>Senses</strong> darkvision 60 ft., tremorsense 30 ft., passive Perception 11<br />
+<strong>Languages</strong> None<br />
+<strong>Challenge</strong> 4 (1,100 XP)</p>
+<p><strong>Thorn Barrier.</strong> When a creature hits the Thorned Crawler with a melee attack, the attacker takes 3 (1d6) piercing damage from the thorns. If the attacker is wearing medium or heavy armor, the damage is reduced to 1.</p>
+<p><strong>Ambush.</strong> The Thorned Crawler has advantage on attack rolls against any creature that has not yet acted in combat.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Multiattack.</strong> The Thorned Crawler makes two attacks: one with its bite and one with its thorned tail.</p>
+<p><strong>Bite.</strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d6 + 4) piercing damage plus 4 (1d8) poison damage.</p>
+<p><strong>Thorned Tail.</strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 10 ft., one target. <em>Hit:</em> 9 (1d10 + 4) bludgeoning damage, and the target must succeed on a DC 14 Strength saving throw or be knocked prone.</p>
+<p><strong>Thorn Burst (Recharge 5-6).</strong> The Thorned Crawler launches a burst of thorns in a 20-foot radius. Each creature in the area must make a DC 14 Dexterity saving throw, taking 15 (3d8 + 2) piercing damage on a failed save, or half as much on a successful one.</p>
+<hr />
+<h2>FINAL BOSS</h2>
+<hr />
+<h3>The King of Ash</h3>
+<p><em>Large Undead, Lawful Evil</em></p>
+<p><strong>Armor Class</strong> 19 (crown of fused metal and bone)<br />
+<strong>Hit Points</strong> 250 (20d10 + 140)<br />
+<strong>Speed</strong> 30 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>22 (+6)</td>
+<td>12 (+1)</td>
+<td>24 (+7)</td>
+<td>20 (+5)</td>
+<td>18 (+4)</td>
+<td>22 (+6)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Str +12, Con +13, Int +11, Wis +10, Cha +12<br />
+<strong>Skills</strong> Arcana +11, History +11, Intimidation +12, Perception +10<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks<br />
+<strong>Damage Immunities</strong> necrotic, poison, psychic<br />
+<strong>Condition Immunities</strong> charmed, exhausted, frightened, paralyzed, petrified, poisoned, stunned<br />
+<strong>Senses</strong> truesight 120 ft., passive Perception 20<br />
+<strong>Languages</strong> Common, Infernal, Abyssal, telepathy 120 ft.<br />
+<strong>Challenge</strong> 10 (5,900 XP)</p>
+<p><strong>Fragment of Sacrifice.</strong> The King of Ash has the Fragment of Sacrifice embedded in his chest. While he holds it, he has advantage on all saving throws and regains 10 HP at the start of each turn. If a creature removes the fragment (requires a DC 20 Strength check while grappling or a DC 20 Arcana check during a specific ritual), the King takes 50 force damage and loses his regeneration.</p>
+<p><strong>Undying Will.</strong> The King of Ash cannot be killed by reducing him to 0 HP unless all five Throne Fragments are present in the throne room. If reduced to 0 HP without the fragments, he reconstitutes in 1d6 rounds with 50 HP. This is not regeneration — it is the throne's power keeping him alive.</p>
+<p><strong>Aura of Ash.</strong> Each creature that starts its turn within 30 feet of the King of Ash takes 10 (3d6) fire damage and 10 (3d6) necrotic damage. A creature can only take damage from this aura once per turn.</p>
+<p><strong>Spellcasting.</strong> The King of Ash is a 20th-level spellcaster. His spellcasting ability is Charisma (spell save DC 20, +12 to hit with spell attacks). He can cast the following spells without requiring material components:</p>
+<p>At will: <em>chill touch, thaumaturgy, command</em><br />
+3/day each: <em>blight, counterspell, dispel magic, fireball</em><br />
+1/day each: <em>dominate person, plane shift (self only to the Shadowfell)</em></p>
+<p><strong>Actions</strong></p>
+<p><strong>Multiattack.</strong> The King of Ash makes two attacks with his Ash Scepter. He can replace one attack with a casting of a cantrip.</p>
+<p><strong>Ash Scepter.</strong> <em>Melee Weapon Attack:</em> +12 to hit, reach 10 ft., one target. <em>Hit:</em> 15 (2d8 + 6) bludgeoning damage plus 10 (3d6) fire damage and 10 (3d6) necrotic damage.</p>
+<p><strong>Crown of Flame (Recharge 4-6).</strong> The King of Ash unleashes a wave of fire from the throne fragment in his chest. Each creature within 60 feet must make a DC 20 Dexterity saving throw, taking 35 (10d6) fire damage and 35 (10d6) necrotic damage on a failed save, or half as much on a successful one. The King regains HP equal to half the total damage dealt.</p>
+<p><strong>Decree of Ash (Recharge 6).</strong> The King of Ash speaks a word of ultimate authority. One creature within 60 feet that can hear him must make a DC 20 Wisdom saving throw. On a failed save, the creature is either:<br />
+- <strong>Paralyzed</strong> for 1 minute (if the King chooses "kneel")<br />
+- <strong>Frightened</strong> for 1 minute (if the King chooses "flee")<br />
+- <strong>Stunned</strong> for 1 minute (if the King chooses "burn" — the creature also takes 21 (6d6) fire damage per round while stunned)</p>
+<p>A creature can repeat the saving throw at the end of each of its turns.</p>
+<p><strong>Legendary Actions (3/turn)</strong></p>
+<p><strong>Move.</strong> The King moves up to 30 feet without provoking opportunity attacks.</p>
+<p><strong>Ash Strike (Costs 1 Action).</strong> The King makes one Ash Scepter attack.</p>
+<p><strong>Rift Tear (Costs 2 Actions).</strong> The King tears at reality, creating a 10-foot rift crack in an unoccupied space within 60 feet. The crack persists for 1 minute. Any creature that starts its turn within 5 feet of the crack takes 10 (3d6) psychic damage.</p>
+<p><strong>Summon Ash Walker (Costs 2 Actions).</strong> One Ash Walker appears in an unoccupied space within 60 feet of the King. It acts on the King's initiative and fights until destroyed.</p>
+<p><strong>The Throne's Protection (Costs 3 Actions).</strong> The King regains 30 HP and gains resistance to all damage until the start of his next turn.</p>
+<hr />
+<h3>Lair Actions (The Throne Room)</h3>
+<p>When fighting inside the throne room, the King of Ash can invoke lair actions. On initiative count 20 (losing initiative ties), the King takes a lair action to produce one of the following effects; the King can't use the same lair action two rounds in a row:</p>
+<ol>
+<li>
+<p><strong>Rift Pulse.</strong> A pulse of violet energy sweeps through the room. Each non-undead creature must make a DC 18 Constitution saving throw or take 14 (4d6) psychic damage and be unable to take reactions until the start of its next turn.</p>
+</li>
+<li>
+<p><strong>Ash Storm.</strong> Burning ash fills the room for 1 minute. The room is heavily obscured. Creatures take 7 (2d6) fire damage at the start of each of their turns. A strong wind or similar effect disperses the ash.</p>
+</li>
+<li>
+<p><strong>Throne's Command.</strong> The throne emits a pulse of necromantic energy. All undead within the room gain 10 temporary HP and advantage on attack rolls until the next lair action.</p>
+</li>
+<li>
+<p><strong>Floor Crack.</strong> A 20-foot section of floor cracks open, revealing a rift below. Creatures standing on that section must make a DC 16 Dexterity saving throw or fall 20 feet into a rift, taking 7 (2d6) bludgeoning damage and 10 (3d6) psychic damage. The floor closes at the start of the next lair action.</p>
+</li>
+</ol>
+<hr />
+<h3>Regional Effects (The Capital)</h3>
+<p>The presence of the King of Ash warps the capital within 1 mile of the throne room:</p>
+<ul>
+<li>Undead within the area have advantage on saving throws against being turned</li>
+<li>Fire damage is increased by 1d6 for all sources</li>
+<li>The sky above the capital is perpetually dark, as if dusk never ends</li>
+<li>Plants within the area wither and die within 24 hours of being planted</li>
+<li>Creatures that die within the area rise as Ash Walkers in 1d4 hours</li>
+</ul>
+<p>These effects end immediately when the King of Ash is permanently destroyed or the Shattered Throne is restored.</p>
+<hr />
+<h2>RIFT COLOSSUS (Optional Boss — Option B only)</h2>
+<h3>Rift Colossus</h3>
+<p><em>Huge Aberration, Chaotic Neutral</em></p>
+<p><strong>Armor Class</strong> 18 (crystallized rift energy)<br />
+<strong>Hit Points</strong> 200 (16d12 + 96)<br />
+<strong>Speed</strong> 40 ft.</p>
+<table>
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>24 (+7)</td>
+<td>10 (+0)</td>
+<td>22 (+6)</td>
+<td>6 (-2)</td>
+<td>12 (+1)</td>
+<td>14 (+2)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saving Throws</strong> Str +12, Con +11, Wis +6<br />
+<strong>Damage Immunities</strong> psychic<br />
+<strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks; fire; lightning<br />
+<strong>Condition Immunities</strong> charmed, frightened, paralyzed, petrified<br />
+<strong>Senses</strong> truesight 60 ft., tremorsense 120 ft., passive Perception 11<br />
+<strong>Languages</strong> None<br />
+<strong>Challenge</strong> 12 (8,400 XP)</p>
+<p><strong>Rift Aura.</strong> Each creature that starts its turn within 20 feet of the Rift Colossus takes 11 (2d10) psychic damage. Spellcasting within 20 feet of the Colossus is difficult — any spell cast requires a DC 16 Constitution saving throw or the spell is lost and the slot is wasted.</p>
+<p><strong>Unstable Form.</strong> When the Rift Colossus takes more than 30 damage from a single attack, it erupts. Each creature within 20 feet must make a DC 19 Dexterity saving throw, taking 21 (6d6) force damage on a failed save, or half as much on a successful one. The area within 20 feet becomes difficult terrain (cracked reality) for 1 minute.</p>
+<p><strong>Siege Monster.</strong> The Colossus deals double damage to objects and structures.</p>
+<p><strong>Actions</strong></p>
+<p><strong>Multiattack.</strong> The Rift Colossus makes three attacks: two with its Rift Fists and one with its Rift Beam.</p>
+<p><strong>Rift Fist.</strong> <em>Melee Weapon Attack:</em> +12 to hit, reach 15 ft., one target. <em>Hit:</em> 23 (3d10 + 7) force damage plus 10 (3d6) psychic damage.</p>
+<p><strong>Rift Beam (Recharge 5-6).</strong> The Colossus fires a beam of concentrated rift energy in a 60-foot line that is 10 feet wide. Each creature in the line must make a DC 19 Dexterity saving throw, taking 45 (10d8) force damage on a failed save, or half as much on a successful one. The beam leaves a rift crack along its path that persists for 1 minute. Any creature that enters the crack takes 10 (3d6) psychic damage.</p>
+<p><strong>Collapse Reality (1/Day).</strong> The Rift Colossus targets a point within 60 feet. A 30-foot radius sphere centered on that point collapses into rift energy for 1 round. Each creature in the area must make a DC 19 Wisdom saving throw. On a failed save, a creature takes 52 (12d8) psychic damage and is stunned for 1 round. On a successful save, a creature takes half damage and isn't stunned. The area returns to normal after 1 round.</p>
+<hr />
+<h1>APPENDICES</h1>
+<h2>A: Magic Items</h2>
+<p><strong>Fragment of Authority</strong> (Wondrous item, requires attunement)<br />
++1 to all saving throws. Can cast <em>Command</em> (DC 15) once per long rest.</p>
+<p><strong>Fragment of Justice</strong> (Weapon augment, requires attunement)<br />
++1d6 radiant damage on weapon attacks against undead. Can cast <em>Detect Evil and Good</em> once per long rest.</p>
+<p><strong>Fragment of Mercy</strong> (Wondrous item, requires attunement)<br />
+Healing spells restore +1d8 HP. Can cast <em>Cure Wounds</em> (3rd level) once per long rest.</p>
+<p><strong>Fragment of Vigilance</strong> (Wondrous item, requires attunement)<br />
++5 to passive Perception. Can't be surprised. Can cast <em>See Invisibility</em> once per long rest.</p>
+<p><strong>Fragment of Sacrifice</strong> (Artifact)<br />
+Only activates during the final encounter with the King of Ash. See Act 3 for details.</p>
+<p><strong>Maren's Focus</strong> (Spellcasting focus, uncommon)<br />
+While holding this focus, Maren (or any spellcaster attuned to it) can cast <em>Detect Magic</em> and <em>Identify</em> without expending spell slots, once each per long rest.</p>
+<p><strong>Sir Aldric's Standard</strong> (Wondrous item, rare)<br />
+While carried by Sir Aldric or a paladin, allies within 30 feet have advantage on saving throws against being frightened. The standard glows faintly in the presence of undead within 120 feet.</p>
+<h2>B: Maps (Descriptions)</h2>
+<h3>Hollow Creek</h3>
+<p>A small logging town with a single main road, surrounded by dark forest. The creek runs along the north side. The Timber Hall (Lord Vance's manor) sits on a hill to the east. The Dying Embers Inn is near the center. The Shrine of the Morninglord is in disrepair at the west edge of town.</p>
+<h3>The Thornwood</h3>
+<p>Dense forest with thorned vines covering every surface. Paths are narrow and twisting. Maren's cottage is at the center, accessible only by a path she reveals. The Glade of Echoes is a clearing halfway through.</p>
+<h3>The Cursed Heartland</h3>
+<p>Open farmland turned to ash. Villages are burned-out husks. The road to the capital is still visible but cracked. Encounters happen at crossroads, ruined inns, and bridge crossings.</p>
+<h3>The Capital (Valdoria)</h3>
+<p>A ruined city. The outer walls are breached. The Ashen Plains surround it on three sides. The palace district is the most intact — the Court of Ash maintains it through sheer necromantic will. The throne room is in the central keep, 200 feet long, vaulted ceiling, the Shattered Throne at the far end.</p>
+<h2>C: Player Handouts</h2>
+<p><strong>Handout 1: The Invitation</strong> (Given at session 1)<br />
+A worn poster found in a border town:</p>
+<blockquote>
+<p><em>ATTENTION: SEEKERS, SOLDIERS, AND SALVATION-SEEKERS</em><br />
+<em>The town of Hollow Creek seeks able-bodied adventurers to investigate disappearances and strange occurrences. Reward: 100 gold pieces. Inquire at the Dying Embers Inn. Lord Vance guarantees safe passage.</em></p>
+</blockquote>
+<p><strong>Handout 2: Maren's Warning</strong> (Given when meeting Maren)<br />
+A note in Maren's handwriting:</p>
+<blockquote>
+<p><em>The rifts are not random. They are wounds — and wounds can be reopened or closed, but never ignored. What cracked the throne was not an enemy. It was someone trying to save us. The road to the capital is not a road. It is a scar. Walk it carefully.</em></p>
+</blockquote>
+<p><strong>Handout 3: Sir Aldric's Oath</strong> (Given when Aldric joins)<br />
+The words Aldric speaks when he agrees to guide the party:</p>
+<blockquote>
+<p><em>I was the king's champion. I stood beside him when the light broke. I have walked this cursed land for three hundred years, unable to die, unable to forget. If you can end this — truly end it — then end me too. I have earned my rest.</em></p>
+</blockquote>
+<hr />
+<p><em>The Shattered Throne — A D&amp;D 5th Edition Campaign</em><br />
+<em>Levels 1-10 | 3 Acts | 20+ Original Monsters</em><br />
+<em>Written for Levi and the kids, because even the fallen kingdoms deserve a good story.</em></p>
+</body>
+</html>
