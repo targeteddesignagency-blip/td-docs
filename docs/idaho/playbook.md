@@ -1,5 +1,5 @@
 # 🦊 Targeted Design Agency — Idaho Branch Playbook
-**Version 1.1 | May 2026**
+**Version 2.0 | May 2026**
 
 > This is your reference guide. Read it once, keep it handy, check it when you're stuck. If it doesn't answer your question, text Dad — that's what he's there for.
 
@@ -12,13 +12,13 @@
 3. [How EDDM Works](#3-how-eddm-works)
 4. [Running a Client — Start to Finish](#4-running-a-client--start-to-finish)
 5. [Who Does What](#5-who-does-what)
-6. [Decision Authority — What You Can Approve vs. What Needs Dad](#6-decision-authority)
-7. [Brand Guidelines](#7-brand-guidelines)
+6. [Decision Authority](#6-decision-authority)
+7. [Brand Guidelines & Branch Avatar](#7-brand-guidelines--branch-avatar)
 8. [Tools & Systems](#8-tools--systems)
 9. [Idaho-Specific Info](#9-idaho-specific-info)
-10. [FAQ — The Questions You're Going to Ask](#10-faq)
-11. [**Outreach Process — Step by Step**](#11-outreach-process--step-by-step)
-12. [**Process Checklist — Never Miss a Step**](#12-process-checklist--never-miss-a-step)
+10. [FAQ](#10-faq)
+11. [Outreach Process](#11-outreach-process--step-by-step)
+12. [Process Checklist](#12-process-checklist--never-miss-a-step)
 
 ---
 
@@ -75,10 +75,10 @@
 | **Single Drop** | $1,200 - $2,000 | Design + print + mail one campaign (5,000-10,000 postcards) |
 | **Grand Opening / Event** | $2,500+ | High-impact design + larger distribution |
 
-### Pricing Flexibility (Nathan's Authority)
+### Pricing Flexibility
 
-- **Up to 15% discount** → Nathan can approve to close a deal
-- **Above 15% discount** → Nathan checks with Dad
+- **Stephanie can approve up to 15% discount** to close a deal
+- **Above 15% discount** → Check with Nathan
 - **Custom deal structure** → Nathan proposes, Dad approves
 - **Annual prepay** → 10% discount is standard (encourages commitment)
 
@@ -89,8 +89,8 @@
 3. Find out their budget range
 4. Find out if they need bilingual
 5. Recommend the tier that fits — don't undersell, don't oversell
-6. If they hesitate on price, you have 15% flexibility
-7. Send them the proposal (ask Stephanie for templates if you need them)
+6. If they hesitate on price, you have 15% flexibility (Stephanie's authority)
+7. Send them the proposal
 
 **Rule of thumb:** It's better to get a client at Economy tier than to lose them because Standard felt too expensive. You can always upsell later.
 
@@ -110,19 +110,19 @@
 ### How a Campaign Works (Step by Step)
 
 ```
-1. CLIENT SIGNS UP
+1. CLIENT SIGNS UP (Stephanie owns this)
    ↓
-2. ROUTE SELECTION (we use data to pick the best routes)
+2. ROUTE SELECTION (TX team provides, Stephanie reviews with client)
    ↓
 3. POSTCARD DESIGN (Stephanie handles this)
    ↓
-4. PRINT (sent to print partner)
+4. PRINT (Nathan coordinates with print partner)
    ↓
-5. MAIL DROP (USPS delivers to every door on selected routes)
+5. USPS DELIVERY (Nathan ensures cards get to USPS on time)
    ↓
-6. REPORTING (we track response rates, provide results to client)
+6. REPORTING (Stephanie sends results to client)
    ↓
-7. RENEW/ADJUST (next month's campaign based on results)
+7. RENEW/ADJUST (Stephanie owns the relationship)
 ```
 
 ### Route Selection — The Secret Sauce
@@ -134,107 +134,159 @@ This is what makes Targeted Design different. We don't just pick random routes. 
 - **Competition** — are there 3 dentists on this route already?
 - **Response probability** — historical data on which routes perform for which industries
 
-The TX team (specifically Sage/Alex) handles the route intelligence. You send them the client info, they send back the recommended routes.
+The TX team (Sage/Alex) handles the route intelligence. Stephanie sends them the client info, they send back the recommended routes.
 
 ---
 
 ## 4. Running a Client — Start to Finish
 
-### Phase 1: Build Buzz & Generate Leads (Kathryn's Job)
+### Phase 1: Generate Leads (Kathryn's Job)
+
+Kathryn manages the branch's **faceless social media presence** using the branch avatar (not her personal identity). The goal is inbound leads — businesses finding us and reaching out.
 
 1. **Post consistently** — Instagram, Facebook, Google Business showing campaigns, results, local business features
-2. **Engage the community** — comment on local business posts, respond to DMs, build relationships
+2. **Engage the community** — comment on local business posts, respond to DMs as the brand
 3. **Share results** — before/after shots, campaign stats, client wins (with permission)
-4. **Respond to inbound leads** — when a business DMs or comments asking about services, respond fast
-5. **Hand warm leads to Nathan** — qualified leads go to Nathan for pricing and closing
+4. **Respond to inbound leads** — when a business DMs or comments asking about services, respond fast as the brand
+5. **Hand warm leads to Stephanie** — qualified leads go straight to Stephanie for follow-up and closing
 
-### Phase 2: Close (Nathan's Job)
+### Phase 2: Sell & Close (Stephanie's Job)
 
-1. **Follow up on warm leads** — Kathryn's social generates interest, Nathan converts it
+Stephanie owns the client relationship from first contact to renewal. Period.
+
+1. **Follow up on warm leads** — Kathryn's social generates interest, Stephanie converts it
 2. **Handle objections** — "too expensive" → show ROI math. "already advertise" → show why EDDM is different
-3. **Get the signed agreement** — send via Square for payment setup
-4. **Hand off to Stephanie** — give her the client brief (who they are, what they want, routes, budget)
+3. **Get the signed agreement** — send via Square for payment setup (all accounts managed from HQ)
+4. **Own the relationship** — Stephanie is the client's person. Always. If there's a problem, they call Stephanie.
 
-### Phase 3: Deliver (Stephanie's Job)
+### Phase 3: Deliver (Stephanie + Nathan)
 
-1. **Creative brief** — understand the client's brand, message, offer
-2. **Design the postcard** — use templates or custom design
-3. **Route selection** — request from TX team with client data
-4. **Client approval** — send design proof to client, get sign-off
-5. **Submit to print** — send to print partner with specifications
-6. **Mail drop** — coordinate with USPS/printer for delivery date
-7. **Report results** — send campaign performance to client
+Stephanie manages the campaign. Nathan handles the operational logistics.
 
-### Phase 4: Retain (Stephanie + Nathan)
+1. **Creative brief** — Stephanie understands the client's brand, message, offer
+2. **Design the postcard** — Stephanie leads creative
+3. **Route selection** — Stephanie requests from TX team with client data
+4. **Client approval** — Stephanie sends design proof to client, gets sign-off
+5. **Submit to print** — Nathan coordinates with print partner, ensures specs are right
+6. **Mail drop** — Nathan ensures cards get printed and delivered to USPS on time
+7. **Report results** — Stephanie sends campaign performance to client
+8. **Renewal** — Stephanie initiates renewal conversation, handles upsell
+
+### Phase 4: Retain (Stephanie's Job)
 
 1. **Monthly check-in** — Stephanie sends campaign results
-2. **Upsell opportunity** — Nathan identifies if they should upgrade tier
-3. **Renewal** — 30 days before contract ends, Nathan reaches out
-4. **Referral ask** — happy clients refer other businesses
+2. **Upsell opportunity** — Stephanie identifies if they should upgrade tier
+3. **Renewal** — 30 days before contract ends, Stephanie reaches out
+4. **Referral ask** — happy clients refer other businesses (Stephanie asks)
 
 ---
 
 ## 5. Who Does What
 
-### Nathan — Branch President
-- Sets strategy and priorities for Idaho
-- Approves big decisions (contracts over $10K, pricing over 15% discount)
-- Handles escalations (unhappy client, vendor problem, team conflict)
-- Reports to Dad weekly
-- **You're not doing the daily work — you're making sure the system works**
-- Check in with Stephanie and Kathryn a few times a week
-- If something's off, fix the process, not just the problem
+### Nathan — Branch President (Operations & Blocker Removal)
+**Philosophy: Leaders Eat Last.** Nathan's job is to make sure Stephanie and Kathryn can do theirs without obstacles.
 
-### Kathryn — Social Media Manager
-- **Your #1 job: build the brand and generate leads online**
-- Create and schedule social media content (Instagram, Facebook, Google Business)
-- Engage with local businesses and community groups online
-- Share campaign results, before/after shots, client wins
-- Generate inbound leads — when businesses see our posts and reach out
-- Respond to DMs and comments quickly — speed wins
-- Build the audience so Nathan has warmer leads to close
-- Track engagement metrics (followers, reach, DMs, leads generated)
-- **Work in batches** — schedule a week of content in one sitting, fits around classes
+- **Primary job: Remove obstacles.** If something blocks Stephanie or Kathryn, Nathan fixes it.
+- Ensures postcards are printed and delivered to USPS on time
+- Manages vendor relationships (printers, USPS, local suppliers)
+- Handles all administrative tasks — contracts, filings, compliance
+- Coordinates with TX HQ for accounts, finance, and legal
+- Steps in when something blocks the pipeline
+- Reports branch performance to Dad weekly
+- **Available evenings/weekends primarily** (full-time job elsewhere)
+- **Nathan doesn't sell. Nathan doesn't manage clients. Nathan enables the people who do.**
 
-### Stephanie — Regional Marketing Manager
-- **Your #1 job: deliver great campaigns**
-- Design postcards, select routes, manage print, coordinate mail drops
-- Client communication during the campaign
-- Send campaign performance reports
-- Keep clients happy so they renew
-- **You have campaign budget authority up to $2K**
-- If a client needs something you can't handle, escalate to Nathan
+### Stephanie — Sales & Client Manager (Owns the Relationship)
+**Stephanie is the client's person from first contact to renewal. Period.**
+
+- First contact, pitch, proposal, contract signing
+- Client onboarding and relationship management
+- Campaign oversight — makes sure the work gets delivered
+- Pricing decisions within approved thresholds (up to 15%)
+- Contract finalization and renewals
+- Upselling existing clients
+- If a client has a problem, they call Stephanie
+- **Stephanie owns the relationship end-to-end.**
+
+### Kathryn — Social Media Manager (Faceless Brand Presence)
+**Kathryn manages the brand, not herself. The avatar represents the branch, not a person.**
+
+- Creates and manages all Idaho branch social media accounts using the **branch avatar**
+- Content creation — posts, stories, reels, before/after campaign shots
+- Community engagement — responding to comments and DMs as the brand
+- Lead generation through social channels
+- Builds brand awareness and local following
+- **Faceless approach:** The avatar represents the brand, not Kathryn personally
+- Works in batches around her class schedule
+- Passes warm leads to Stephanie for follow-up and closing
+
+### How They Work Together
+
+```
+Kathryn (Faceless Social)    Stephanie (Sales & Client Mgr)    Nathan (Ops & Blockers)
+    │                                │                              │
+    ├── Brand avatar posts ──────────┤                              │
+    ├── Build local following ───────┤                              │
+    ├── Generate inbound leads ───────┤                              │
+    ├── Respond to DMs as brand ─────┤                              │
+    │                                │                              │
+    │                        ┌───────┘                              │
+    │                        ├── Qualify the lead                  │
+    │                        ├── Pitch & propose                    │
+    │                        ├── Close the deal                     │
+    │                        ├── Sign contract (HQ accounts)        │
+    │                        ├── Oversee campaign delivery           │
+    │                        ├── Client check-ins                   │
+    │                        └── Renewals & upsells                │
+    │                                                             ┌────┘
+    │                                                             ├── Print coordination
+    │                                                             ├── USPS delivery
+    │                                                             ├── Vendor management
+    │                                                             ├── Admin & compliance
+    │                                                             ├── Unblocks Stephanie
+    │                                                             └── HQ coordination
+    │                                │                              │
+    └── Results/case studies ◄──────┘                              │
+        (feeds the next cycle)                                     │
+```
+
+**Kathryn generates the leads. Stephanie owns the relationships. Nathan removes the obstacles.**
 
 ### When Roles Overlap
 
 | Situation | Who Leads |
 |-----------|-----------|
-| Client is unhappy with results | Stephanie (delivery) + Kathryn (relationship) |
-| Client wants to upgrade their package | Nathan (close it) |
-| Client wants a custom campaign | Stephanie (scope it) + Nathan (price it) |
-| Client threatens to leave | Nathan (decide) |
-| New territory/vertical to pursue | Nathan (decide) + Kathryn (explore digitally) |
+| Client is unhappy with results | Stephanie (she owns the relationship) |
+| Client wants to upgrade their package | Stephanie (she owns the relationship) |
+| Client wants a custom campaign | Stephanie (scopes it) + Nathan (handles logistics) |
+| Client threatens to leave | Stephanie (retention) + Nathan (remove blockers) |
+| New territory/vertical to pursue | Nathan (strategy) + Kathryn (explore digitally) |
+| Print vendor is late | Nathan (his job to fix) |
+| Postcards didn't arrive at USPS | Nathan (his job to fix) |
+| Social media isn't generating leads | Kathryn (her domain) |
+| Client needs a contract amendment | Stephanie (she owns the contract) |
 
 ---
 
 ## 6. Decision Authority
 
-### You Can Approve Without Asking
+### Who Can Approve What Without Asking
 
 | Who | What |
 |-----|------|
-| **Nathan** | Any branch operation, vendor contracts under $10K, hiring Idaho help, pricing overrides up to 30% |
-| **Kathryn** | Social media content, engagement, inbound leads |
-| **Stephanie** | Campaign budgets under $2K, creative decisions, client communications |
+| **Stephanie** | Client contracts under $5K/mo, pricing up to 15% discount, campaign budgets under $2K, client communications, creative decisions |
+| **Kathryn** | Social media content, engagement, inbound lead responses (as brand avatar) |
+| **Nathan** | Vendor contracts under $10K, operational decisions, branch admin, hiring Idaho help |
 
 ### Needs Nathan's Approval
 
 | What | Why |
 |------|-----|
-| New client over $5K/mo | Big commitment = bigger risk |
+| Client over $5K/mo | Big commitment = bigger risk |
 | Pricing discount over 15% | Protects margins |
 | Custom deal terms | Needs strategic sign-off |
 | New vendor or supplier | Operational impact |
+| Social media ad spend over $100/mo | Budget impact |
 
 ### Needs Dad's Approval
 
@@ -243,17 +295,17 @@ The TX team (specifically Sage/Alex) handles the route intelligence. You send th
 | New client over $10K/mo | Major commitment |
 | Vendor contracts over $10K | Financial exposure |
 | Pricing discount over 30% | Below margin floor |
-| Using Targeted Design branding in new ways | Brand protection |
+| Using TDA branding in new ways | Brand protection |
 | Branch strategy changes | Strategic direction |
 | Idaho office/location | Major commitment |
 
 ### The Rule of Thumb
 
-**If you're not sure, ask.** It's better to check than to guess wrong. Nobody's going to be annoyed that you asked — they'll be annoyed if you made a $5K mistake without checking.
+**If you're not sure, ask.** Nathan first, then Dad. Nobody's going to be annoyed that you asked — they'll be annoyed if you made a $5K mistake without checking.
 
 ---
 
-## 7. Brand Guidelines
+## 7. Brand Guidelines & Branch Avatar
 
 ### The Name
 - **Targeted Design Agency** — always use the full name in formal contexts
@@ -277,9 +329,30 @@ The TX team (specifically Sage/Alex) handles the route intelligence. You send th
 - Anything that implies legal, tax, or financial advice
 - Anything that criticizes a competitor by name
 
-### Colors
-- Primary: Check with Dad for the current brand palette
-- When in doubt, use clean, professional, bold colors
+### 🎭 Branch Avatar (Faceless Social Media)
+
+The Idaho branch uses a **faceless social media approach**. All accounts are managed under a brand avatar, not any individual's personal identity.
+
+**Why faceless?**
+- Protects team members' personal privacy
+- Brand consistency regardless of who's running the accounts
+- Professional appearance that scales
+- The brand sells, not the person
+
+**Avatar Requirements:**
+- Represents the local community and what we do (direct mail, local business, Idaho)
+- Professional but approachable
+- Works as profile picture and in content
+- Consistent across Instagram, Facebook, Google Business
+- NOT a person's face — think logo, mascot, or illustrated character
+
+**Avatar Ideas:**
+- A stylized mountain/ridge line (Idaho landscape) with a postcard motif
+- A fox (matching the TDA brand 🦊) with Idaho elements
+- An illustrated local business owner silhouette
+- A geometric design combining Idaho outline + direct mail imagery
+
+*The avatar will be designed and added to brand assets. All Idaho social accounts will use this avatar.*
 
 ---
 
@@ -287,7 +360,7 @@ The TX team (specifically Sage/Alex) handles the route intelligence. You send th
 
 ### Payment Processing — Square
 - All client payments go through **Square**
-- Dad set this up — ask him for access if you need it
+- **All accounts managed from HQ (Texas)** — no separate Idaho accounts
 - Clients can pay by card, ACH, or invoice link
 - **Never accept cash or personal checks** — everything goes through Square
 
@@ -295,12 +368,12 @@ The TX team (specifically Sage/Alex) handles the route intelligence. You send th
 - **Text/Call Dad** for anything urgent
 - **Email** for formal client communications
 - **Group chat** (family) for quick questions
-- **Don't use personal social media for business** unless it's a business account
+- **Don't use personal social media for business** — use the brand accounts only
 
 ### Design & Production
 - Postcard templates are stored in the shared drive (ask Dad for access)
 - Stephanie handles all design — use Canva, Adobe, or whatever works
-- Print partners: Check with Dad for the current approved print vendor
+- Print partners: Nathan coordinates with the approved print vendor
 - USPS EDDM: Use the USPS EDDM tool at eddm.usps.com
 
 ### Client Pipeline Tracking
@@ -339,11 +412,11 @@ The TX team (specifically Sage/Alex) handles the route intelligence. You send th
 - **Business-in-a-Box hardware sales to Idaho customers require sales tax collection**
 - Services (marketing) generally aren't subject to sales tax in Idaho — but verify with CPA
 
-### Networking Opportunities
-- Local chambers of commerce
-- BNI chapters
-- Small business meetups
-- Industry associations (Idaho Dental Association, Idaho Trial Lawyers, etc.)
+### All Accounts Managed from HQ
+- **No separate Idaho bank accounts or payment processors**
+- Square, banking, vendor accounts — all managed from Texas HQ
+- Idaho branch operates under HQ accounts with branch-level tracking
+- Nathan coordinates with HQ for any account access needed
 
 ---
 
@@ -355,7 +428,7 @@ The TX team (specifically Sage/Alex) handles the route intelligence. You send th
 
 ### "A client wants a discount bigger than 15%. Can I do it?"
 
-Ask Nathan. He has authority up to 30%. Above that, he checks with Dad.
+Stephanie checks with Nathan. He can approve up to 30%. Above that, Nathan checks with Dad.
 
 ### "How long does a campaign take from start to mail drop?"
 
@@ -374,8 +447,8 @@ Marketing services are generally not subject to sales tax in Idaho. Tangible pro
 
 1. Find out why — is it the results, the relationship, or the money?
 2. If it's results → Stephanie reviews the campaign data, proposes adjustments
-3. If it's money → Kathryn can discuss a lower tier or adjusted scope
-4. If they still want out → Nathan handles the cancellation per the contract terms
+3. If it's money → Stephanie can discuss a lower tier or adjusted scope
+4. If they still want out → Stephanie handles the cancellation per contract terms
 5. **Never argue with a client who wants to leave.** Part professionally. They might come back.
 
 ### "What if I mess something up?"
@@ -390,14 +463,15 @@ Tell someone. Nathan first, then Dad if it's big. The worst thing you can do is 
 - Network at chamber events
 - Ask existing clients for referrals
 - Look for new businesses (grand opening signs = they need customers)
+- **Kathryn's social media should be generating inbound leads**
 
 ### "Do I need to be an expert in marketing?"
 
-No. You need to be an expert in **listening to what the client needs and connecting them with the right solution.** The TX team handles the heavy lifting on strategy, data, and design. You're the human connection — the person they trust, the face they see, the voice they hear.
+No. You need to be an expert in **listening to what the client needs and connecting them with the right solution.** The TX team handles the heavy lifting on strategy, data, and design. Stephanie is the human connection — the person they trust, the voice they hear, the one who owns the relationship.
 
 ### "What's our advantage over a bigger agency?"
 
-- We're local and personal — they're not talking to an account manager, they're talking to Kathryn or Nathan
+- We're local and personal — they're not talking to an account manager, they're talking to Stephanie
 - We're data-driven — we use AI for route selection, not guesswork
 - We're bilingual — huge advantage in markets with Spanish-speaking populations
 - We're affordable — bigger agencies charge $5K+/mo minimums
@@ -417,16 +491,23 @@ No. You need to be an expert in **listening to what the client needs and connect
 ║            Idaho Branch                       ║
 ╠══════════════════════════════════════════════╣
 ║                                              ║
+║  ROLES:                                      ║
+║  Stephanie → Sales & Client Manager (owns    ║
+║              the relationship end-to-end)    ║
+║  Nathan     → Operations (removes blockers)   ║
+║  Kathryn    → Social Media (faceless avatar)  ║
+║                                              ║
 ║  PRICING:                                    ║
 ║  Economy:  $897/mo   (5K cards)             ║
 ║  Standard: $1,497/mo (10K cards)           ║
 ║  Premium:  $2,497/mo (25K cards)           ║
 ║                                              ║
 ║  DISCOUNT AUTHORITY:                         ║
-║  Kathryn: social media authority              ║
-║  Nathan:  up to 30% (closes all deals)       ║
-║  Nathan:  up to 30%                         ║
-║  Dad:     above 30%                         ║
+║  Stephanie: up to 15%                        ║
+║  Nathan:    up to 30%                        ║
+║  Dad:       above 30%                        ║
+║                                              ║
+║  ACCOUNTS: All managed from HQ (Texas)       ║
 ║                                              ║
 ║  CAMPAIGN TIMELINE:                          ║
 ║  Design → Print → Mail = 2-3 weeks          ║
@@ -444,17 +525,18 @@ No. You need to be an expert in **listening to what the client needs and connect
 This is the exact sequence we follow to turn a raw lead into a paying client. Every step must be completed in order. **No skipping.** If a step is missed, everything downstream breaks.
 
 ### Step 1: Lead Generation & Enrichment
-**Owner:** Sage Mitchell (Research)
+**Owner:** Sage Mitchell (Research) + Kathryn (Social Media)
 **Deliverable:** Wiki page for each prospect
 
 What happens:
-1. Sage generates 8-10 fresh San Antonio business leads daily (daily prospect feed)
-2. Each lead is enriched with:
+1. Sage generates 8-10 fresh business leads daily (daily prospect feed)
+2. Kathryn's social media generates inbound leads (brand avatar, faceless approach)
+3. Each lead is enriched with:
    - Full business info: name, address, industry, estimated revenue, years in business
    - Owner/decision maker: name, title, email, phone
    - Competitive landscape: nearby competitors, current marketing, reviews
-3. A **wiki page** is created for every prospect at `agency/campaigns/{id}/prospects/{name}/wiki.md`
-4. Leads are delivered to `agency/campaigns/{id}/prospects/YYYY-MM-DD.md`
+4. A **wiki page** is created for every prospect at `agency/campaigns/{id}/prospects/{name}/wiki.md`
+5. Leads are delivered to `agency/campaigns/{id}/prospects/YYYY-MM-DD.md`
 
 **Gate:** Wiki page must exist before moving to Step 2. No wiki = no ads.
 
@@ -486,11 +568,11 @@ What happens:
 ---
 
 ### Step 3: Cold Contact Outreach
-**Owner:** River Castillo (Sales) + Sales Team
+**Owner:** Stephanie (Idaho) + River Castillo (TX Sales)
 **Deliverable:** Outreach emails sent & tracked
 
 What happens:
-1. River sends cold contact emails to each prospect containing:
+1. Stephanie sends cold contact emails to each Idaho prospect containing:
    - The 3 tiered ad attachments (visual proof — not PDF proposals)
    - Campaign schedule for current/upcoming campaign
    - Link to agency website
@@ -518,34 +600,35 @@ What happens:
 1. When a prospect responds to outreach, Hermes takes over:
    - Qualifies the lead: confirms business, budget range, timeline
    - Answers basic questions about services and pricing
-   - Schedules appointment for Levi to call or visit in person
+   - Schedules appointment for Stephanie to call or meet in person
 2. Hermes sends:
    - Calendar invite to both parties
-   - Meeting prep brief to Levi (prospect wiki summary, ad tiers selected, talking points)
+   - Meeting prep brief to Stephanie (prospect wiki summary, ad tiers selected, talking points)
 3. If in-person visit is needed, Hermes coordinates logistics (address, directions, time)
 
-**Gate:** Appointment confirmed by both parties before Levi's calendar. No confirmation = no meeting.
+**Gate:** Appointment confirmed by both parties. No confirmation = no meeting.
 
 ---
 
 ### Step 5: Close or Nurture
-**Owner:** Levi Jones (Closer) + River Castillo (Sales)
+**Owner:** Stephanie (Idaho Sales & Client Manager)
 **Deliverable:** Signed contract OR scheduled nurture date
 
 What happens:
-1. Levi takes the call or visit
+1. Stephanie takes the call or visit
 2. Two outcomes:
 
 **✅ CLOSE NOW:** Prospect signs for current campaign
-- Contract sent via Square for payment setup
-- Onboarding begins (Stephanie/Kathryn takes over delivery)
+- Contract sent via Square for payment setup (HQ accounts)
+- Onboarding begins (Stephanie manages the process)
 - Client added to active roster in revenue tracking
 
 **📅 CLOSE LATER:** Prospect isn't ready right now
 - Set for next campaign cycle
 - Move to quarterly nurture sequence
 - Calendar reminder set for next outreach window
-3. Either way, the relationship is captured
+
+3. Either way, the relationship is captured — Stephanie owns it
 
 **Gate:** Contract signed OR nurture date set before leaving this step. No orphaned leads.
 
@@ -568,7 +651,7 @@ What happens:
 Use this checklist for **every prospect, every campaign, every time.** If something is checked off but the deliverable doesn't exist, it's not done.
 
 ### Lead Intake
-- [ ] Lead generated from prospect feed or inbound source
+- [ ] Lead generated from prospect feed or inbound source (Kathryn's social)
 - [ ] Business info collected (name, address, industry, revenue, years)
 - [ ] Decision maker identified (name, title, email, phone)
 - [ ] Competitor landscape documented
@@ -600,34 +683,35 @@ Use this checklist for **every prospect, every campaign, every time.** If someth
 - [ ] Appointment type confirmed (phone call vs. in-person visit)
 - [ ] Date/time agreed by both parties
 - [ ] Calendar invite sent
-- [ ] Meeting prep brief sent to Levi
+- [ ] Meeting prep brief sent to Stephanie
 
 ### Close
-- [ ] Levi completed call/visit
-- [ ] **If closed:** Contract sent via Square, payment set up, client onboarded
+- [ ] Stephanie completed call/visit
+- [ ] **If closed:** Contract sent via Square (HQ accounts), payment set up, client onboarded
 - [ ] **If not now:** Nurture date set, moved to next campaign cycle
 - [ ] Revenue tracking updated in `memory/revenue-state.json`
 - [ ] Communications log updated
 
 ### Campaign Delivery (After Close)
-- [ ] Creative brief completed (client brand, message, offer)
-- [ ] Postcard design finalized and client-approved
-- [ ] Route selection requested from TX team
-- [ ] Print order submitted to print partner
-- [ ] Mail drop date confirmed with USPS/printer
-- [ ] Campaign performance report sent to client
-- [ ] Monthly check-in scheduled
-- [ ] Upsell opportunity assessed
+- [ ] Creative brief completed (client brand, message, offer) — Stephanie
+- [ ] Postcard design finalized and client-approved — Stephanie
+- [ ] Route selection requested from TX team — Stephanie
+- [ ] Print order submitted to print partner — Nathan coordinates
+- [ ] Mail drop date confirmed with USPS/printer — Nathan ensures delivery
+- [ ] Campaign performance report sent to client — Stephanie
+- [ ] Monthly check-in scheduled — Stephanie
+- [ ] Upsell opportunity assessed — Stephanie
 
 ### Post-Campaign
-- [ ] Results reported to client
-- [ ] Renewal conversation initiated (30 days before contract end)
-- [ ] Referral request made to happy client
+- [ ] Results reported to client — Stephanie
+- [ ] Renewal conversation initiated (30 days before contract end) — Stephanie
+- [ ] Referral request made to happy client — Stephanie
 - [ ] Campaign data logged for route intelligence improvements
 - [ ] Next campaign cycle initiated
+- [ ] Case study shared on social media (with permission) — Kathryn
 
 ---
 
-*Version 1.1 — May 2026. Sections 11-12 added: Outreach Process and Process Checklist.*
+*Version 2.0 — May 2026. Updated roles: Stephanie=Sales & Client Manager, Nathan=Operations (Leaders Eat Last), Kathryn=Faceless Social Media. All accounts managed from HQ.*
 
 *🦊 Targeted Design Agency — "We don't just mail postcards. We mail smart."*
